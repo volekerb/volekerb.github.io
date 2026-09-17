@@ -1,44 +1,29 @@
-# Personal Website - Vsevolod Brekelov
+# Personal website — Vsevolod Brekelov
 
-## Overview
-A modern, responsive personal website showcasing professional skills, projects, and contact information.
+Static site for [brekelov.com](https://brekelov.com), served from GitHub Pages (`main`) with Cloudflare DNS.
 
-## Features
-- Responsive single-page design
-- Smooth scrolling navigation
-- Project showcase section
-- Contact form
-- Modern, minimalist UI
+## Local preview
 
-## Setup
-1. Clone the repository
-2. Open `index.html` in a modern web browser
-3. Customize content in the HTML files
-4. Replace placeholder images and links
+Open `index.html` in a browser, or from this directory:
 
-## Customization
-- Update personal details in `index.html`
-- Modify styles in `styles.css`
-- Add your projects in the Projects section
-- Replace social media links
+```bash
+python3 -m http.server 8080
+```
 
-## Technologies
-- HTML5
-- CSS3
-- Vanilla JavaScript
-- Font Awesome for icons
+## Contact form
 
-## Deployment
-Can be easily deployed on:
-- GitHub Pages
-- Netlify
-- Vercel
+The form posts to [Formsubmit](https://formsubmit.co). The first live submission sends a confirmation email to `vsevolod.brekelov@gmail.com` — approve that once, then messages arrive as usual.
 
-## TODO
-- Add actual project details
-- Implement backend for contact form
-- Add Google Analytics
-- Optimize performance
+## HTTPS
+
+GitHub Pages cannot issue a certificate while Cloudflare proxies the domain. In Cloudflare:
+
+1. SSL/TLS → **Full (strict)**
+2. Edge Certificates → **Always Use HTTPS**
+3. Redirect `www.brekelov.com` to `https://brekelov.com` (HTTPS, 301)
+
+The site also upgrades `http://` and `www` in the page itself as a fallback.
 
 ## License
-MIT License
+
+MIT
