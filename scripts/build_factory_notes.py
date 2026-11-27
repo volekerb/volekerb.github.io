@@ -15,7 +15,7 @@ def page(title, description, body, data, alternate=""):
     return f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{escape(title)} · Seva Brekelov</title><meta name="description" content="{escape(description)}">
-<link rel="stylesheet" href="../portfolio-3.css">{alternate}
+<link rel="stylesheet" href="../portfolio-3.css?v=92ce920b27">{alternate}
 <script type="application/ld+json">{markup}</script></head><body>
 <a href="#story" class="skip">Skip to article</a><div class="wrap"><header>
 <a href="../" class="name"><span class="monogram" aria-hidden="true">sb.</span> Seva Brekelov</a>
