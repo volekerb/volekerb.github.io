@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Building an AI factory · Seva Brekelov</title><meta name="description" content="What I learned running Hivemill at home, from the first crowded queue to the checks that decide whether a change can ship.">
+<link rel="stylesheet" href="../portfolio-3.css">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Building an AI factory",
+  "description": "What I learned running Hivemill at home, from the first crowded queue to the checks that decide whether a change can ship.",
+  "hasPart": [
+    {
+      "@type": "BlogPosting",
+      "headline": "I had 23 agents running. Only five were workers.",
+      "url": "23-agents-five-workers.html"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Writing down a lesson didn’t mean the agents learned it.",
+      "url": "did-the-agents-learn.html"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Merged didn’t mean deployed.",
+      "url": "merged-didnt-mean-deployed.html"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Why I replaced the agent hierarchy with a runner.",
+      "url": "replacing-the-hierarchy.html"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "The factory manufactured its own CI queue.",
+      "url": "manufacturing-a-ci-queue.html"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "The acceptance check was wrong.",
+      "url": "acceptance-check-was-wrong.html"
+    }
+  ]
+}</script></head><body>
+<a href="#story" class="skip">Skip to article</a><div class="wrap"><header>
+<a href="../" class="name"><span class="monogram" aria-hidden="true">sb.</span> Seva Brekelov</a>
+<nav aria-label="Main"><a href="../#projects">Projects</a><a href="../#skills">Toolkit</a><a href="../#writing">Writing</a><a href="../#readings">Readings</a></nav>
+</header><main id="story" class="longform series-page"><p class="meta">Hivemill · Field notes</p><h1>Building an AI factory</h1>
+<p class="standfirst">What I learned running Hivemill at home, from the first crowded queue to the checks that decide whether a change can ship.</p><ol class="series-list"><li><span class="series-index" aria-hidden="true">01</span><div>
+<h2><a href="23-agents-five-workers.html">I had 23 agents running. Only five were workers.</a></h2>
+<p>Nine workers were waiting while leads and judges occupied capacity. The session count made a poor progress report.</p></div></li><li><span class="series-index" aria-hidden="true">02</span><div>
+<h2><a href="did-the-agents-learn.html">Writing down a lesson didn’t mean the agents learned it.</a></h2>
+<p>A checking skill had shipped. Four of the 33 coder sessions in the lesson record used it.</p></div></li><li><span class="series-index" aria-hidden="true">03</span><div>
+<h2><a href="merged-didnt-mean-deployed.html">Merged didn’t mean deployed.</a></h2>
+<p>The live checkout drifted for roughly 29 hours. Later, a dashboard change exposed another gap between the build on disk and the process serving traffic.</p></div></li><li><span class="series-index" aria-hidden="true">04</span><div>
+<h2><a href="replacing-the-hierarchy.html">Why I replaced the agent hierarchy with a runner.</a></h2>
+<p>The first pilot merged four of five tasks. The second merged three of six and exposed behavior changes the judge had waved through.</p></div></li><li><span class="series-index" aria-hidden="true">05</span><div>
+<h2><a href="manufacturing-a-ci-queue.html">The factory manufactured its own CI queue.</a></h2>
+<p>One day produced 175 branch refreshes. On the next, 18 of 20 task sessions were idle while their Stop hooks waited for checks.</p></div></li><li><span class="series-index" aria-hidden="true">06</span><div>
+<h2><a href="acceptance-check-was-wrong.html">The acceptance check was wrong.</a></h2>
+<p>A regex rejected passing Go tests. Another proof expected release conditions on a pull-request branch. More implementation work couldn’t make those checks sound.</p></div></li></ol>
+<aside class="article-aside"><h2>Where the numbers come from</h2><p>My review covers 23 October to 27 November 2026 and includes 2,223 tasks, 75 goals and 56 recorded lessons. The lessons table stops on 10 November. For later incidents I used session accounts, pull requests and logs. Each post names the record behind its figures.</p></aside></main>
+<footer><a href="../#writing">All writing</a><div><a href="../about.txt">Profile in Markdown</a><a href="../#contact">Get in touch</a></div></footer>
+</div></body></html>

@@ -10,6 +10,10 @@ Open `index.html` in a browser, or from this directory:
 python3 -m http.server 8080
 ```
 
+## Portfolio and articles
+
+GitHub Pages serves the HTML, CSS and JavaScript directly from the repository root. Edit the six factory essays in `content/factory-notes.json`, then run `python3 scripts/build_factory_notes.py` to regenerate their HTML and text versions in `factory/`. The agent index lives at `/llms.txt` and links to the plain-text profile at `/about.txt`.
+
 ## Contact form
 
 The form posts to [Formsubmit](https://formsubmit.co). The first live submission sends a confirmation email to `vsevolod.brekelov@gmail.com` — approve that once, then messages arrive as usual.

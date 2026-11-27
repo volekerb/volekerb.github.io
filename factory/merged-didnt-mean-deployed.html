@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Merged didn’t mean deployed. · Seva Brekelov</title><meta name="description" content="The live checkout drifted for roughly 29 hours. Later, a dashboard change exposed another gap between the build on disk and the process serving traffic.">
+<link rel="stylesheet" href="../portfolio-3.css"><link rel="alternate" type="text/plain" href="merged-didnt-mean-deployed.txt" title="Article in Markdown">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Merged didn’t mean deployed.",
+  "description": "The live checkout drifted for roughly 29 hours. Later, a dashboard change exposed another gap between the build on disk and the process serving traffic.",
+  "inLanguage": "en",
+  "author": {
+    "@type": "Person",
+    "@id": "/#seva",
+    "name": "Seva Brekelov",
+    "url": "/"
+  },
+  "isPartOf": {
+    "@type": "CreativeWorkSeries",
+    "name": "Building an AI factory",
+    "url": "index.html"
+  }
+}</script></head><body>
+<a href="#story" class="skip">Skip to article</a><div class="wrap"><header>
+<a href="../" class="name"><span class="monogram" aria-hidden="true">sb.</span> Seva Brekelov</a>
+<nav aria-label="Main"><a href="../#projects">Projects</a><a href="../#skills">Toolkit</a><a href="../#writing">Writing</a><a href="../#readings">Readings</a></nav>
+</header><main id="story" class="longform series-page"><p class="meta"><a href="index.html">Building an AI factory</a> · 3 of 6</p>
+<h1>Merged didn’t mean deployed.</h1><p class="byline">Seva Brekelov</p><p class="standfirst">The live checkout drifted for roughly 29 hours. Later, a dashboard change exposed another gap between the build on disk and the process serving traffic.</p>
+<div class="article-copy"><p>A pull request can give a tidy answer to “did we merge it?” In one Hivemill incident I needed the answer to a harder question: “what is running?” The checkout used by the live service had ended up detached from its branch. Lesson L-054 records roughly 29 hours of deployment drift.</p><p>A later dashboard change gave me another version of the same problem. There was an updated binary on disk while an older service process kept running. Inspecting the new file would have given me every reason to expect the new behavior. The process still handling requests had other ideas.</p><p>There are three observations I want in a deployment check now: the revision I intended to release, the revision I installed, and the revision reported by the process answering a request. If two of those disagree, that tells me where to start looking. If I collect only the first two, a missing restart can still look like success.</p><p>Those observations are a design requirement I took from the incidents. The records establish the drift and the stale process. They don’t establish that every service in my lab now reports all three revisions. That last part is what I’d verify in a follow-up deployment.</p></div>
+<aside class="article-aside"><h2>Sources</h2><p>Operator record L-054 and a later dashboard incident described in the factory session review.</p><div class="textlinks"></div></aside>
+<div class="article-sources"><a rel="next" href="replacing-the-hierarchy.html">Next · Why I replaced the agent hierarchy with a runner.</a><a href="merged-didnt-mean-deployed.txt">Read in Markdown</a></div></main>
+<footer><a href="../#writing">All writing</a><div><a href="../about.txt">Profile in Markdown</a><a href="../#contact">Get in touch</a></div></footer>
+</div></body></html>

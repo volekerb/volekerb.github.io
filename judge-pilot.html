@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Three changes the judge missed · Seva Brekelov</title><meta name="description" content="A Hivemill pilot revealed a gap between checking that a feature works and checking everything else a patch changes."><link rel="stylesheet" href="portfolio-3.css"><script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Three changes the judge missed",
+  "inLanguage": "en",
+  "author": {
+    "@type": "Person",
+    "@id": "/#seva",
+    "name": "Seva Brekelov",
+    "url": "/"
+  }
+}</script></head><body><a href="#story" class="skip">Skip to article</a><div class="wrap"><header><a href="./" class="name"><span class="monogram" aria-hidden="true">sb.</span> Seva Brekelov</a><nav aria-label="Main"><a href="./#projects">Projects</a><a href="./#skills">Toolkit</a><a href="./#writing">Writing</a><a href="./#readings">Readings</a></nav></header><main id="story" class="longform"><p class="meta">Research notebook · Pilot notes</p><h1>Three changes the judge missed</h1><p class="standfirst">A Hivemill pilot revealed a gap between checking that a feature works and checking everything else a patch changes.</p><h2>What happened</h2><p>In the second pilot, the judge passed three changes in behavior that the acceptance criteria had never requested. Its verdict said there were no unasked changes. The requested feature and its tests only told part of the story.</p>
+<h2>What changed in review</h2><p>Pull request #904 changed what the judge had to return. For every change in behavior it found, it had to point to the part of the spec that justified it. The runner also flagged files outside the declared scope. The new verdict format made room to hold an uncertain change for a human decision.</p>
+<aside class="article-aside"><span class="meta">Example for illustration</span><p>A task asks for a configurable timeout. Its patch also changes the default for every existing caller. A test for the new setting could pass. Listing both behaviors makes the second decision visible to the reviewer.</p></aside>
+<h2>What I’d measure next</h2><p>The pilot exposed a failure. To measure the effect of the fix, I’d give the old and new instructions the same diffs, including changes that stay entirely within scope. I’d count missed side effects and unnecessary holds. A judge that flags every change would be expensive for the humans reading its reports.</p>
+<div class="article-sources"><a href="https://github.com/volekerb/hivemill/blob/f0c566a5be8ba25d3f957b281dc5954a8a1ff010/docs/adr/0009-option-b-runner.md#pilot-results">Pilot results</a><a href="https://github.com/volekerb/hivemill/pull/904">Pull request #904</a><a href="https://github.com/volekerb/hivemill/blob/f0c566a5be8ba25d3f957b281dc5954a8a1ff010/roles/hivemill/task-judge.md">Current judge instructions</a></div></main><footer><a href="./">Back to Seva’s workshop</a><a href="./#writing">All writing</a><a href="./#contact">Get in touch</a></footer></div></body></html>

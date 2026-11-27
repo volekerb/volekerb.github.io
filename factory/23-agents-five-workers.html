@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>I had 23 agents running. Only five were workers. · Seva Brekelov</title><meta name="description" content="Nine workers were waiting while leads and judges occupied capacity. The session count made a poor progress report.">
+<link rel="stylesheet" href="../portfolio-3.css"><link rel="alternate" type="text/plain" href="23-agents-five-workers.txt" title="Article in Markdown">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "I had 23 agents running. Only five were workers.",
+  "description": "Nine workers were waiting while leads and judges occupied capacity. The session count made a poor progress report.",
+  "inLanguage": "en",
+  "author": {
+    "@type": "Person",
+    "@id": "/#seva",
+    "name": "Seva Brekelov",
+    "url": "/"
+  },
+  "isPartOf": {
+    "@type": "CreativeWorkSeries",
+    "name": "Building an AI factory",
+    "url": "index.html"
+  }
+}</script></head><body>
+<a href="#story" class="skip">Skip to article</a><div class="wrap"><header>
+<a href="../" class="name"><span class="monogram" aria-hidden="true">sb.</span> Seva Brekelov</a>
+<nav aria-label="Main"><a href="../#projects">Projects</a><a href="../#skills">Toolkit</a><a href="../#writing">Writing</a><a href="../#readings">Readings</a></nav>
+</header><main id="story" class="longform series-page"><p class="meta"><a href="index.html">Building an AI factory</a> · 1 of 6</p>
+<h1>I had 23 agents running. Only five were workers.</h1><p class="byline">Seva Brekelov</p><p class="standfirst">Nine workers were waiting while leads and judges occupied capacity. The session count made a poor progress report.</p>
+<div class="article-copy"><p>I was trying to get more work through Hivemill. In one October snapshot, I had 23 agents running. Only five of them were workers. Meanwhile, nine workers were waiting for a turn. The factory looked busy, and it was. The question was what it was busy doing.</p><p>Leads and judges had real jobs. Someone had to hand off a specification and someone had to decide whether the change met it. The trouble in that snapshot was that coordination had claimed capacity the queued workers could have used. Starting another session would have looked like progress by the same measure that had already misled me.</p><p>That made a different design worth trying. In the November runner, one task session owns the change from implementation through opening the pull request. A gate reruns the checks. A fresh judge still gets a say, but I don’t need a standing chain of conversational roles for every handoff.</p><p>The October count tells me why I wanted to simplify. It can’t tell me how much throughput the simplification bought. For that I’d want two numbers from comparable workloads: how long a ready task waited for a worker, and how long it took before its change could actually be used.</p></div>
+<aside class="article-aside"><h2>Sources</h2><p>Operator record L-046, October. The 23 running sessions and nine waiting workers are different counts.</p><div class="textlinks"><a href="https://github.com/volekerb/hivemill/blob/f0c566a5be8ba25d3f957b281dc5954a8a1ff010/docs/adr/0009-option-b-runner.md">Runner decision and pilot results</a></div></aside>
+<div class="article-sources"><a rel="next" href="did-the-agents-learn.html">Next · Writing down a lesson didn’t mean the agents learned it.</a><a href="23-agents-five-workers.txt">Read in Markdown</a></div></main>
+<footer><a href="../#writing">All writing</a><div><a href="../about.txt">Profile in Markdown</a><a href="../#contact">Get in touch</a></div></footer>
+</div></body></html>

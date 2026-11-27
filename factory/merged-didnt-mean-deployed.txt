@@ -1,0 +1,17 @@
+# Merged didn’t mean deployed.
+
+Seva Brekelov · [Building an AI factory](index.html) · 3 of 6
+
+The live checkout drifted for roughly 29 hours. Later, a dashboard change exposed another gap between the build on disk and the process serving traffic.
+
+A pull request can give a tidy answer to “did we merge it?” In one Hivemill incident I needed the answer to a harder question: “what is running?” The checkout used by the live service had ended up detached from its branch. Lesson L-054 records roughly 29 hours of deployment drift.
+
+A later dashboard change gave me another version of the same problem. There was an updated binary on disk while an older service process kept running. Inspecting the new file would have given me every reason to expect the new behavior. The process still handling requests had other ideas.
+
+There are three observations I want in a deployment check now: the revision I intended to release, the revision I installed, and the revision reported by the process answering a request. If two of those disagree, that tells me where to start looking. If I collect only the first two, a missing restart can still look like success.
+
+Those observations are a design requirement I took from the incidents. The records establish the drift and the stale process. They don’t establish that every service in my lab now reports all three revisions. That last part is what I’d verify in a follow-up deployment.
+
+## Sources
+
+Operator record L-054 and a later dashboard incident described in the factory session review.

@@ -1,0 +1,23 @@
+# Seva Brekelov
+
+Vsevolod “Seva” Brekelov is a Staff Engineer at MongoDB, based in Utrecht, Netherlands. He builds a platform for software modernization and works directly with customers as a field engineer.
+
+## Projects and experience
+
+- [Hivemill](https://hivemill.dev/) is Seva’s independent, open-source software factory. It runs coding tasks on his homelab and checks proposed changes against their specifications. The [catalog](https://hivemill.dev/catalog/) contains skills and roles other builders can use. [Source code](https://github.com/volekerb/hivemill).
+- Dibsley is Seva’s independent iOS product. It is in development toward its first App Store release.
+- At Miro, Seva led AI engineering for the launch of Miro AI. His experience includes product companies, large technology companies and banks.
+- Seva has taught software testing and is revising and translating his lectures. He is studying mechanical engineering and is interested in electronics.
+
+## Writing
+
+- [Building an AI factory](factory/index.html) is Seva’s six-part series on operating Hivemill. [Start with the worker-capacity incident](factory/23-agents-five-workers.txt).
+
+- [Three changes the judge missed](judge-pilot.html) looks at what an agent missed in a Hivemill pilot.
+- [How I run an AI factory at home](homelab.html) is a working draft about Seva’s setup and the path a task takes through it.
+- [Seva’s Habr archive](https://habr.com/ru/users/vbrekelov/articles/) includes interviews about building a conference video platform and cross-browser testing with Playwright.
+- [Engineer Readings](https://t.me/s/engineerreadings) is Seva’s Telegram channel. It includes articles and videos by other creators alongside his own project updates.
+
+## Contact
+
+Seva is interested in working with engineers and product builders. [Email Seva](mailto:vsevolod.brekelov@gmail.com), visit [GitHub](https://github.com/volekerb) or connect on [LinkedIn](https://www.linkedin.com/in/brekelov/).

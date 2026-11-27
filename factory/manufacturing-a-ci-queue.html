@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The factory manufactured its own CI queue. · Seva Brekelov</title><meta name="description" content="One day produced 175 branch refreshes. On the next, 18 of 20 task sessions were idle while their Stop hooks waited for checks.">
+<link rel="stylesheet" href="../portfolio-3.css"><link rel="alternate" type="text/plain" href="manufacturing-a-ci-queue.txt" title="Article in Markdown">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "The factory manufactured its own CI queue.",
+  "description": "One day produced 175 branch refreshes. On the next, 18 of 20 task sessions were idle while their Stop hooks waited for checks.",
+  "inLanguage": "en",
+  "author": {
+    "@type": "Person",
+    "@id": "/#seva",
+    "name": "Seva Brekelov",
+    "url": "/"
+  },
+  "isPartOf": {
+    "@type": "CreativeWorkSeries",
+    "name": "Building an AI factory",
+    "url": "index.html"
+  }
+}</script></head><body>
+<a href="#story" class="skip">Skip to article</a><div class="wrap"><header>
+<a href="../" class="name"><span class="monogram" aria-hidden="true">sb.</span> Seva Brekelov</a>
+<nav aria-label="Main"><a href="../#projects">Projects</a><a href="../#skills">Toolkit</a><a href="../#writing">Writing</a><a href="../#readings">Readings</a></nav>
+</header><main id="story" class="longform series-page"><p class="meta"><a href="index.html">Building an AI factory</a> · 5 of 6</p>
+<h1>The factory manufactured its own CI queue.</h1><p class="byline">Seva Brekelov</p><p class="standfirst">One day produced 175 branch refreshes. On the next, 18 of 20 task sessions were idle while their Stop hooks waited for checks.</p>
+<div class="article-copy"><p>On 26 November, Hivemill refreshed branches 175 times. Two tasks had their branches refreshed 17 times each. Each refresh started a new CI run and cancelled the one in flight. The runner treated a cancellation like a failed check and woke a session to fix a pull request that might have been fine.</p><p>We changed the decision about when to refresh. The runner waits for a green result before refreshing a head and gives each repository one refresh slot. A cancelled check stays pending. A shared changelog edit also stopped counting as evidence that two changes overlapped.</p><p>The next day, a different wait left 18 of 20 task sessions idle. A Stop hook was holding a session open while a local CI job waited in a queue. The hook could hit its 30-minute timeout without producing a decision. We changed it to enqueue the work and return. The merge step still requires a green result on the exact commit being merged.</p><p>The two changes answer different questions: when should the factory create another CI run, and who needs to wait for it? The pull requests record the fixes and their checks. I’d want a later sample of refreshes per merge and time spent waiting before claiming a sustained throughput gain.</p></div>
+<aside class="article-aside"><h2>Sources</h2><p>Changes and incident counts are documented in pull requests #1068 and #1136.</p><div class="textlinks"><a href="https://github.com/volekerb/hivemill/pull/1068">Branch refresh fix · PR #1068</a><a href="https://github.com/volekerb/hivemill/pull/1136">Stop hook fix · PR #1136</a></div></aside>
+<div class="article-sources"><a rel="next" href="acceptance-check-was-wrong.html">Next · The acceptance check was wrong.</a><a href="manufacturing-a-ci-queue.txt">Read in Markdown</a></div></main>
+<footer><a href="../#writing">All writing</a><div><a href="../about.txt">Profile in Markdown</a><a href="../#contact">Get in touch</a></div></footer>
+</div></body></html>

@@ -1,0 +1,80 @@
+[
+  {
+    "slug": "23-agents-five-workers",
+    "title": "I had 23 agents running. Only five were workers.",
+    "dek": "Nine workers were waiting while leads and judges occupied capacity. The session count made a poor progress report.",
+    "paragraphs": [
+      "I was trying to get more work through Hivemill. In one October snapshot, I had 23 agents running. Only five of them were workers. Meanwhile, nine workers were waiting for a turn. The factory looked busy, and it was. The question was what it was busy doing.",
+      "Leads and judges had real jobs. Someone had to hand off a specification and someone had to decide whether the change met it. The trouble in that snapshot was that coordination had claimed capacity the queued workers could have used. Starting another session would have looked like progress by the same measure that had already misled me.",
+      "That made a different design worth trying. In the November runner, one task session owns the change from implementation through opening the pull request. A gate reruns the checks. A fresh judge still gets a say, but I don’t need a standing chain of conversational roles for every handoff.",
+      "The October count tells me why I wanted to simplify. It can’t tell me how much throughput the simplification bought. For that I’d want two numbers from comparable workloads: how long a ready task waited for a worker, and how long it took before its change could actually be used."
+    ],
+    "record": "Operator record L-046, October. The 23 running sessions and nine waiting workers are different counts.",
+    "links": [["Runner decision and pilot results", "https://github.com/volekerb/hivemill/blob/f0c566a5be8ba25d3f957b281dc5954a8a1ff010/docs/adr/0009-option-b-runner.md"]]
+  },
+  {
+    "slug": "did-the-agents-learn",
+    "title": "Writing down a lesson didn’t mean the agents learned it.",
+    "dek": "A checking skill had shipped. Four of the 33 coder sessions in the lesson record used it.",
+    "paragraphs": [
+      "I had done the part that was easy to see: a checking skill existed, and a coder could use it. When I looked at the sessions recorded in lesson L-033, only four out of 33 had used it. The presence of the file answered a different question from the one I cared about.",
+      "I saw something similar with specifications passed through messages. A message could have been sent successfully, yet the next session could still proceed without its contents. The point where I recorded an instruction and the point where the worker needed it were two different places.",
+      "In the later runner, a task has to name the proof for each acceptance criterion before dispatch. The gate can rerun the named checks. That gives me a concrete event to inspect when I ask what happened on a particular task. It also means an important check can survive a handoff between sessions.",
+      "I don’t have a second comparable count showing that the original skill’s uptake improved. I’d repeat the audit on eligible tasks and record whether the check ran, what it found, and whether anybody acted on the finding. A higher invocation count alone would leave the last two questions open."
+    ],
+    "record": "Operator record L-033 covers the original 33 coder sessions. The later runner decision documents the proof requirement.",
+    "links": [["How the runner handles acceptance proofs", "https://github.com/volekerb/hivemill/blob/f0c566a5be8ba25d3f957b281dc5954a8a1ff010/docs/adr/0009-option-b-runner.md"]]
+  },
+  {
+    "slug": "merged-didnt-mean-deployed",
+    "title": "Merged didn’t mean deployed.",
+    "dek": "The live checkout drifted for roughly 29 hours. Later, a dashboard change exposed another gap between the build on disk and the process serving traffic.",
+    "paragraphs": [
+      "A pull request can give a tidy answer to “did we merge it?” In one Hivemill incident I needed the answer to a harder question: “what is running?” The checkout used by the live service had ended up detached from its branch. Lesson L-054 records roughly 29 hours of deployment drift.",
+      "A later dashboard change gave me another version of the same problem. There was an updated binary on disk while an older service process kept running. Inspecting the new file would have given me every reason to expect the new behavior. The process still handling requests had other ideas.",
+      "There are three observations I want in a deployment check now: the revision I intended to release, the revision I installed, and the revision reported by the process answering a request. If two of those disagree, that tells me where to start looking. If I collect only the first two, a missing restart can still look like success.",
+      "Those observations are a design requirement I took from the incidents. The records establish the drift and the stale process. They don’t establish that every service in my lab now reports all three revisions. That last part is what I’d verify in a follow-up deployment."
+    ],
+    "record": "Operator record L-054 and a later dashboard incident described in the factory session review.",
+    "links": []
+  },
+  {
+    "slug": "replacing-the-hierarchy",
+    "title": "Why I replaced the agent hierarchy with a runner.",
+    "dek": "The first pilot merged four of five tasks. The second merged three of six and exposed behavior changes the judge had waved through.",
+    "paragraphs": [
+      "My earlier pipeline passed work through a lead, coder, reviewer, QA session and judge. Each new reviewer needed context. When a task came back, part of what I was paying for was reconstructing a conversation the factory had already had.",
+      "The runner gives one session the task, the tests, the fixes and the pull request. A gate re-executes the named proofs. Then a fresh judge reads the change against the specification. I kept a separate judgment call at the point where a plausible implementation still needs someone to ask whether it was the change I requested.",
+      "Pilot one merged four of five tasks at an estimated $1.33 per merged pull request. Pilot two merged three of six at an estimated $4.64. I estimated both costs from session transcripts. The second pilot also surfaced three unrequested changes in behavior that the judge had accepted. A count of successful merges would have hidden them.",
+      "The verdict now asks the judge to list each changed behavior and point to the words in the specification that justify it. That gives me something concrete to question. Two small pilots with different tasks still leave the long-run cost and the rate of missed side effects open."
+    ],
+    "record": "Accepted architecture decision of 25 November. The estimates come from transcripts. I didn’t reconcile them against invoices.",
+    "links": [["Architecture decision and both pilot runs", "https://github.com/volekerb/hivemill/blob/f0c566a5be8ba25d3f957b281dc5954a8a1ff010/docs/adr/0009-option-b-runner.md"], ["Three changes the judge missed", "../judge-pilot.html"]]
+  },
+  {
+    "slug": "manufacturing-a-ci-queue",
+    "title": "The factory manufactured its own CI queue.",
+    "dek": "One day produced 175 branch refreshes. On the next, 18 of 20 task sessions were idle while their Stop hooks waited for checks.",
+    "paragraphs": [
+      "On 26 November, Hivemill refreshed branches 175 times. Two tasks had their branches refreshed 17 times each. Each refresh started a new CI run and cancelled the one in flight. The runner treated a cancellation like a failed check and woke a session to fix a pull request that might have been fine.",
+      "We changed the decision about when to refresh. The runner waits for a green result before refreshing a head and gives each repository one refresh slot. A cancelled check stays pending. A shared changelog edit also stopped counting as evidence that two changes overlapped.",
+      "The next day, a different wait left 18 of 20 task sessions idle. A Stop hook was holding a session open while a local CI job waited in a queue. The hook could hit its 30-minute timeout without producing a decision. We changed it to enqueue the work and return. The merge step still requires a green result on the exact commit being merged.",
+      "The two changes answer different questions: when should the factory create another CI run, and who needs to wait for it? The pull requests record the fixes and their checks. I’d want a later sample of refreshes per merge and time spent waiting before claiming a sustained throughput gain."
+    ],
+    "record": "Changes and incident counts are documented in pull requests #1068 and #1136.",
+    "links": [["Branch refresh fix · PR #1068", "https://github.com/volekerb/hivemill/pull/1068"], ["Stop hook fix · PR #1136", "https://github.com/volekerb/hivemill/pull/1136"]]
+  },
+  {
+    "slug": "acceptance-check-was-wrong",
+    "title": "The acceptance check was wrong.",
+    "dek": "A regex rejected passing Go tests. Another proof expected release conditions on a pull-request branch. More implementation work couldn’t make those checks sound.",
+    "paragraphs": [
+      "I wanted each task to come with a proof that somebody else could run. That made it tempting to treat a failing proof as a reliable request to change the code. Two sessions gave me reasons to inspect the proof itself first.",
+      "In one, the regular expression used to recognize a successful Go test run rejected passing output. In another, a release check assumed conditions that couldn’t hold on a pull-request branch. Reworking the feature in either session would have left the same mismatch waiting at the gate.",
+      "The Dibsley pilot showed a third case. Its code changes landed, but signing and keychain access still blocked the iOS step. That tells me something about the environment where the release has to happen. It doesn’t tell me that the code was signed or that the app reached the store.",
+      "The discipline I’d apply to a new proof is small enough to do before assigning the task. Run it on something known to pass, then something known to fail, in the same kind of environment the task will get. When a required credential exists only on the release machine, record that prerequisite so the next engineer knows what remains to be checked."
+    ],
+    "record": "Factory task-session review and the Dibsley pilot account. The signing blocker is the last state reported in that account.",
+    "links": []
+  }
+]

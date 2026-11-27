@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The acceptance check was wrong. · Seva Brekelov</title><meta name="description" content="A regex rejected passing Go tests. Another proof expected release conditions on a pull-request branch. More implementation work couldn’t make those checks sound.">
+<link rel="stylesheet" href="../portfolio-3.css"><link rel="alternate" type="text/plain" href="acceptance-check-was-wrong.txt" title="Article in Markdown">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "The acceptance check was wrong.",
+  "description": "A regex rejected passing Go tests. Another proof expected release conditions on a pull-request branch. More implementation work couldn’t make those checks sound.",
+  "inLanguage": "en",
+  "author": {
+    "@type": "Person",
+    "@id": "/#seva",
+    "name": "Seva Brekelov",
+    "url": "/"
+  },
+  "isPartOf": {
+    "@type": "CreativeWorkSeries",
+    "name": "Building an AI factory",
+    "url": "index.html"
+  }
+}</script></head><body>
+<a href="#story" class="skip">Skip to article</a><div class="wrap"><header>
+<a href="../" class="name"><span class="monogram" aria-hidden="true">sb.</span> Seva Brekelov</a>
+<nav aria-label="Main"><a href="../#projects">Projects</a><a href="../#skills">Toolkit</a><a href="../#writing">Writing</a><a href="../#readings">Readings</a></nav>
+</header><main id="story" class="longform series-page"><p class="meta"><a href="index.html">Building an AI factory</a> · 6 of 6</p>
+<h1>The acceptance check was wrong.</h1><p class="byline">Seva Brekelov</p><p class="standfirst">A regex rejected passing Go tests. Another proof expected release conditions on a pull-request branch. More implementation work couldn’t make those checks sound.</p>
+<div class="article-copy"><p>I wanted each task to come with a proof that somebody else could run. That made it tempting to treat a failing proof as a reliable request to change the code. Two sessions gave me reasons to inspect the proof itself first.</p><p>In one, the regular expression used to recognize a successful Go test run rejected passing output. In another, a release check assumed conditions that couldn’t hold on a pull-request branch. Reworking the feature in either session would have left the same mismatch waiting at the gate.</p><p>The Dibsley pilot showed a third case. Its code changes landed, but signing and keychain access still blocked the iOS step. That tells me something about the environment where the release has to happen. It doesn’t tell me that the code was signed or that the app reached the store.</p><p>The discipline I’d apply to a new proof is small enough to do before assigning the task. Run it on something known to pass, then something known to fail, in the same kind of environment the task will get. When a required credential exists only on the release machine, record that prerequisite so the next engineer knows what remains to be checked.</p></div>
+<aside class="article-aside"><h2>Sources</h2><p>Factory task-session review and the Dibsley pilot account. The signing blocker is the last state reported in that account.</p><div class="textlinks"></div></aside>
+<div class="article-sources"><a href="index.html">Return to the series</a><a href="acceptance-check-was-wrong.txt">Read in Markdown</a></div></main>
+<footer><a href="../#writing">All writing</a><div><a href="../about.txt">Profile in Markdown</a><a href="../#contact">Get in touch</a></div></footer>
+</div></body></html>

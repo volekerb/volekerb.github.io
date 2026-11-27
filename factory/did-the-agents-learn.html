@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Writing down a lesson didn’t mean the agents learned it. · Seva Brekelov</title><meta name="description" content="A checking skill had shipped. Four of the 33 coder sessions in the lesson record used it.">
+<link rel="stylesheet" href="../portfolio-3.css"><link rel="alternate" type="text/plain" href="did-the-agents-learn.txt" title="Article in Markdown">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Writing down a lesson didn’t mean the agents learned it.",
+  "description": "A checking skill had shipped. Four of the 33 coder sessions in the lesson record used it.",
+  "inLanguage": "en",
+  "author": {
+    "@type": "Person",
+    "@id": "/#seva",
+    "name": "Seva Brekelov",
+    "url": "/"
+  },
+  "isPartOf": {
+    "@type": "CreativeWorkSeries",
+    "name": "Building an AI factory",
+    "url": "index.html"
+  }
+}</script></head><body>
+<a href="#story" class="skip">Skip to article</a><div class="wrap"><header>
+<a href="../" class="name"><span class="monogram" aria-hidden="true">sb.</span> Seva Brekelov</a>
+<nav aria-label="Main"><a href="../#projects">Projects</a><a href="../#skills">Toolkit</a><a href="../#writing">Writing</a><a href="../#readings">Readings</a></nav>
+</header><main id="story" class="longform series-page"><p class="meta"><a href="index.html">Building an AI factory</a> · 2 of 6</p>
+<h1>Writing down a lesson didn’t mean the agents learned it.</h1><p class="byline">Seva Brekelov</p><p class="standfirst">A checking skill had shipped. Four of the 33 coder sessions in the lesson record used it.</p>
+<div class="article-copy"><p>I had done the part that was easy to see: a checking skill existed, and a coder could use it. When I looked at the sessions recorded in lesson L-033, only four out of 33 had used it. The presence of the file answered a different question from the one I cared about.</p><p>I saw something similar with specifications passed through messages. A message could have been sent successfully, yet the next session could still proceed without its contents. The point where I recorded an instruction and the point where the worker needed it were two different places.</p><p>In the later runner, a task has to name the proof for each acceptance criterion before dispatch. The gate can rerun the named checks. That gives me a concrete event to inspect when I ask what happened on a particular task. It also means an important check can survive a handoff between sessions.</p><p>I don’t have a second comparable count showing that the original skill’s uptake improved. I’d repeat the audit on eligible tasks and record whether the check ran, what it found, and whether anybody acted on the finding. A higher invocation count alone would leave the last two questions open.</p></div>
+<aside class="article-aside"><h2>Sources</h2><p>Operator record L-033 covers the original 33 coder sessions. The later runner decision documents the proof requirement.</p><div class="textlinks"><a href="https://github.com/volekerb/hivemill/blob/f0c566a5be8ba25d3f957b281dc5954a8a1ff010/docs/adr/0009-option-b-runner.md">How the runner handles acceptance proofs</a></div></aside>
+<div class="article-sources"><a rel="next" href="merged-didnt-mean-deployed.html">Next · Merged didn’t mean deployed.</a><a href="did-the-agents-learn.txt">Read in Markdown</a></div></main>
+<footer><a href="../#writing">All writing</a><div><a href="../about.txt">Profile in Markdown</a><a href="../#contact">Get in touch</a></div></footer>
+</div></body></html>

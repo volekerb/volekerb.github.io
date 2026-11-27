@@ -1,229 +1,86 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vsevolod Brekelov — Principal Software Engineer</title>
-    <meta name="description" content="Principal Software Engineer specializing in distributed systems, AI/LLM, and engineering leadership. Consulting and mentoring after work with Google, Nike, Miro, and fintech.">
-    <meta name="author" content="Vsevolod Brekelov">
-    <meta name="theme-color" content="#1d4ed8">
-    <meta name="color-scheme" content="light dark">
-    <link rel="canonical" href="https://brekelov.com/">
-    <link rel="icon" type="image/png" href="/favicon.png">
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-
-    <meta property="og:type" content="website">
-    <meta property="og:site_name" content="Vsevolod Brekelov">
-    <meta property="og:url" content="https://brekelov.com/">
-    <meta property="og:title" content="Vsevolod Brekelov — Principal Software Engineer">
-    <meta property="og:description" content="Principal Software Engineer specializing in distributed systems, AI/LLM, and engineering leadership. Consulting and mentoring after work with Google, Nike, Miro, and fintech.">
-    <meta property="og:image" content="https://brekelov.com/og-image.png">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta property="og:locale" content="en_US">
-
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Vsevolod Brekelov — Principal Software Engineer">
-    <meta name="twitter:description" content="Principal Software Engineer specializing in distributed systems, AI/LLM, and engineering leadership.">
-    <meta name="twitter:image" content="https://brekelov.com/og-image.png">
-    <meta name="twitter:creator" content="@brekelov">
-
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Person",
-      "name": "Vsevolod Brekelov",
-      "alternateName": "Seva",
-      "url": "https://brekelov.com/",
-      "email": "mailto:vsevolod.brekelov@gmail.com",
-      "jobTitle": "Principal Software Engineer",
-      "description": "Principal Software Engineer specializing in distributed systems, AI/LLM integration, and engineering leadership.",
-      "sameAs": [
-        "https://github.com/volekerb",
-        "https://www.linkedin.com/in/brekelov/",
-        "https://x.com/brekelov"
-      ]
-    }
-    </script>
-
-    <link rel="stylesheet" href="/styles.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <script>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f8f6ef"><title>Seva Brekelov · The workshop</title><meta name="description" content="Seva Brekelov, Staff Engineer at MongoDB. Software modernization, field engineering, Hivemill, and notes from the workshop."><link rel="stylesheet" href="portfolio-3.css"><script src="portfolio-3.js" defer></script><link rel="alternate" type="text/plain" title="Profile in Markdown" href="about.txt"><script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "mainEntity": {
+    "@type": "Person",
+    "@id": "/#seva",
+    "name": "Seva Brekelov",
+    "alternateName": "Vsevolod Brekelov",
+    "jobTitle": "Staff Engineer",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "MongoDB"
+    },
+    "homeLocation": {
+      "@type": "Place",
+      "name": "Utrecht, Netherlands"
+    },
+    "description": "Seva builds a software modernization platform at MongoDB and works as a field engineer. His independent projects include Hivemill and Dibsley.",
+    "sameAs": [
+      "https://github.com/volekerb",
+      "https://www.linkedin.com/in/brekelov/",
+      "https://habr.com/ru/users/vbrekelov/"
+    ]
+  }
+}</script>
+<meta name="author" content="Vsevolod Brekelov">
+<link rel="canonical" href="https://brekelov.com/">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Seva Brekelov">
+<meta property="og:url" content="https://brekelov.com/">
+<meta property="og:title" content="Seva Brekelov · The workshop">
+<meta property="og:description" content="Staff Engineer at MongoDB. Building Hivemill, an AI software factory, and writing about what happens when agents do the work.">
+<meta property="og:image" content="https://brekelov.com/og-image.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:creator" content="@brekelov">
+<script>
         (function () {
             var host = location.hostname;
-            if (host === "localhost" || host === "127.0.0.1") return;
+            if (host !== "brekelov.com" && host !== "www.brekelov.com") return;
             if (host === "www.brekelov.com" || location.protocol === "http:") {
                 location.replace("https://brekelov.com" + location.pathname + location.search + location.hash);
             }
         })();
     </script>
 </head>
-<body>
-    <a class="skip-link" href="#main">Skip to content</a>
-    <div class="container">
-        <header>
-            <nav aria-label="Primary">
-                <a href="/" class="logo" aria-label="Vsevolod Brekelov home">VB</a>
-                <ul>
-                    <li><a href="#testimonials">Testimonials</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                    <li><a href="/assets/BrekelovSevaCV.pdf" class="cv-link" download>CV</a></li>
-                </ul>
-            </nav>
-        </header>
+<body><a href="#main" class="skip">Skip to content</a><div class="wrap">
+<header><a href="#main" class="name"><span class="monogram" aria-hidden="true">sb.</span> Seva Brekelov</a><nav aria-label="Main"><a href="#projects">Projects</a><a href="#skills">Toolkit</a><a href="#writing">Writing</a><a href="#readings">Readings</a><a class="contact-nav" href="#contact">Contact</a></nav></header>
+<main id="main">
+<section class="hero" aria-labelledby="intro"><div class="hero-copy"><div class="place">Utrecht, Netherlands</div><h1 id="intro">Hi, I’m <em>Seva.</em></h1>
+<p class="lead">I build software and products.</p>
+<p>I’m a Staff Engineer at MongoDB, where I build a platform for software modernization and work as a field engineer. On my own time I’m building <a href="#hivemill">Hivemill</a>, a software factory that runs on my homelab.</p>
+<p class="secondary">I’m also studying mechanical engineering and exploring electronics. This is where I keep what I make, learn and teach.</p>
+<a class="primary" href="#projects">Explore my work</a></div>
+<section class="press" aria-labelledby="press-title">
+<div class="press-top"><span>Hivemill / interactive example</span><span class="press-light" aria-hidden="true"></span></div>
+<h2 id="press-title">Can this workspace go?</h2>
+<div class="press-machine" aria-hidden="true"><div class="machine-grid"></div><div class="folder-back"></div><div class="work-paper"><i></i><i></i><i></i></div><div class="folder-front"><span>WORKTREE</span><b></b></div><div class="stamp" id="stamp">DRY RUN</div></div>
+<div class="press-panel"><label for="case">Inspect a workspace</label>
+<div class="selectetch"><select id="case"><option value="stash">Merged task with a Git stash</option><option value="clear">Finished task with all checks passed</option><option value="busy">Workspace in use by a process</option></select></div>
+<div class="press-action"><button id="inspect" type="button">Run dry check</button><span id="receipt" role="status">Choose a case and inspect it.</span></div></div></section></section>
 
-        <main id="main">
-            <section class="hero">
-                <h1>Hey, I'm Seva <span aria-hidden="true">👋</span></h1>
-                <div class="hero-content">
-                    <p class="hero-intro">Principal Software Engineer with a passion for building exceptional systems and growing engineering talent.</p>
+<section id="projects" class="section work"><div class="sectionhead"><h2>Selected work</h2><span class="aside-text">Products &amp; engineering</span></div>
+<div class="projects">
+<article id="hivemill" class="project featured"><p class="meta">Open source · AI tooling</p><h3>Hivemill</h3><p>My agents used to live on my laptop. On my homelab they can keep working after I close the lid. That left me with a question. What evidence should the factory require before it merges a change?</p><p>Hivemill runs a coding session for each task, repeats the checks and asks a fresh judge to compare the change with the spec.</p><div class="textlinks"><a href="https://hivemill.dev/">Explore Hivemill</a><a href="homelab.html">How I run it at home</a></div></article>
+<div class="other-projects"><article class="project"><p class="meta">iOS · In development</p><h3>Dibsley</h3><p>An independent iOS app I’m preparing for its first App Store release.</p></article><article class="project"><p class="meta">Earlier team project · Miro</p><h3>Miro AI</h3><p>I led AI engineering for the launch, working across product, engineering and external providers to deliver it in a month and a half.</p><a href="/assets/BrekelovSevaCV.pdf">Read the experience in my CV</a></article></div>
+</div></section>
 
-                    <div class="experience-highlights">
-                        <p>With over a decade in software development and 5+ years in engineering leadership, I've had the privilege of working with industry leaders including Google, Nike, Miro, and various fintech companies. I specialize in building scalable distributed systems using Java, Kotlin, TypeScript and Go, with expertise in AI/LLM integration and WebRTC-powered real-time audio/video streaming solutions.</p>
-
-                        <p>Currently, I focus on:</p>
-                        <ul class="focus-areas">
-                            <li>Consulting businesses and startups on technical strategy</li>
-                            <li>Mentoring engineers and engineering managers</li>
-                            <li>Building enterprise-ready solutions with AI/LLM</li>
-                            <li>Building high-performing teams and driving engineering excellence</li>
-                        </ul>
-                    </div>
-
-                    <div class="expertise-grid">
-                        <div class="expertise-item">
-                            <span class="expertise-years">10+</span>
-                            <span class="expertise-label">Years Development</span>
-                        </div>
-                        <div class="expertise-item">
-                            <span class="expertise-years">5+</span>
-                            <span class="expertise-label">Years Leadership and Mentoring</span>
-                        </div>
-                        <div class="expertise-item">
-                            <span class="expertise-years">5</span>
-                            <span class="expertise-label">Years Management</span>
-                        </div>
-                    </div>
-
-                    <div class="tech-stack" aria-label="Technologies">
-                        <span class="tech-tag">Java</span>
-                        <span class="tech-tag">TypeScript</span>
-                        <span class="tech-tag">Go</span>
-                        <span class="tech-tag">Kotlin</span>
-                        <span class="tech-tag">WebRTC</span>
-                        <span class="tech-tag">LLM</span>
-                        <span class="tech-tag">Distributed Systems</span>
-                    </div>
-
-                    <div class="social-links">
-                        <a href="https://x.com/brekelov" target="_blank" rel="noopener noreferrer" class="social-link">
-                            <span class="social-icon" aria-hidden="true">𝕏</span>
-                            <span>Twitter</span>
-                        </a>
-                        <a href="https://github.com/volekerb" target="_blank" rel="noopener noreferrer" class="social-link">
-                            <span class="social-icon" aria-hidden="true">⌨️</span>
-                            <span>GitHub</span>
-                        </a>
-                        <a href="https://www.linkedin.com/in/brekelov/" target="_blank" rel="noopener noreferrer" class="social-link">
-                            <span class="social-icon" aria-hidden="true">💼</span>
-                            <span>LinkedIn</span>
-                        </a>
-                        <a href="https://t.me/engineerreadings" target="_blank" rel="noopener noreferrer" class="social-link">
-                            <span class="social-icon" aria-hidden="true">📚</span>
-                            <span>Engineering Articles</span>
-                        </a>
-                    </div>
-                </div>
-            </section>
-
-            <section id="testimonials" class="testimonials">
-                <h2>Professional Endorsements</h2>
-                <div class="testimonials-grid">
-                    <article class="testimonial">
-                        <div class="testimonial-header">
-                            <div class="testimonial-author">
-                                <h3>Varun Parmar</h3>
-                                <p class="title">General Manager at Adobe</p>
-                            </div>
-                        </div>
-                        <blockquote>
-                            I had the pleasure of working closely with Seva during the launch of Miro AI. His exceptional technical architecture skills were instrumental in the success of the project. Seva consistently demonstrated outstanding acumen in making critical trade-off decisions, ensuring the AI platform was robust for production use cases. His collaborative approach with all functions greatly enhanced the team's cohesion and we were able to ship a basket of compelling experiences in a very short amount of time. Seva is an invaluable asset to any team, and I highly recommend him for his expertise and dedication.
-                        </blockquote>
-                    </article>
-
-                    <article class="testimonial">
-                        <div class="testimonial-header">
-                            <div class="testimonial-author">
-                                <h3>Teo Georgoulis</h3>
-                                <p class="title">Head of Delivery at XYB</p>
-                            </div>
-                        </div>
-                        <blockquote>
-                            Seva is a swiss army knife, he can do the work of few engineers in the price of one and on top of his technical skills he is able to build the network in the organisation to unblock himself from any dependancy, which is as valuable as his technical capability. He has shown the ability to work in numerous team frameworks and is been always able to push the limits of the group. He is self-motivated and requires no supervision. You can rest assure what should be delivered will be delivered. When you start recruiting for your project team, you start the roster with people like Seva and you know you can sail any weather.
-                        </blockquote>
-                    </article>
-
-                    <article class="testimonial">
-                        <div class="testimonial-header">
-                            <div class="testimonial-author">
-                                <h3>Manik Sachdeva</h3>
-                                <p class="title">Head of Engineering at Around (Miro)</p>
-                            </div>
-                        </div>
-                        <blockquote>
-                            Seva is an extremely sharp engineer who always has the "can do attitude". Seva is humble, sharp and always trying to make the product better. As a very senior engineer, Seva has been essential for Miro's success. His impact is felt in many parts of the organization and he's involved in many long term initiatives &amp; bets. I would have him on my team 100% of the time.
-                        </blockquote>
-                    </article>
-
-                    <article class="testimonial">
-                        <div class="testimonial-header">
-                            <div class="testimonial-author">
-                                <h3>Ton Badal Regàs</h3>
-                                <p class="title">Data @ Papaya - Electrifying fleets</p>
-                            </div>
-                        </div>
-                        <blockquote>
-                            Seva has made invaluable contributions to the team. He is passionate and knowledgeable about engineering and technologies, reliable and hardworking, but most important he's a great person, always willing to help and support, approachable, and created a great team culture. I've learned a lot from Seva, thanks again for everything!
-                        </blockquote>
-                    </article>
-
-                    <article class="testimonial">
-                        <div class="testimonial-header">
-                            <div class="testimonial-author">
-                                <h3>Simon Swan</h3>
-                                <p class="title">Director of Machine Learning &amp; Engineering</p>
-                            </div>
-                        </div>
-                        <blockquote>
-                            Seva is an incredibly devoted, reliable, and talented engineer. He treats those around him as family and seems to find the time to do the same amount of work that a small team can achieve. I've learned a great deal and have really enjoyed all of our insightful discussions on effective engineering and processes. It's been an honour!
-                        </blockquote>
-                    </article>
-
-                    <article class="testimonial">
-                        <div class="testimonial-header">
-                            <div class="testimonial-author">
-                                <h3>Larisa Sharova</h3>
-                                <p class="title">Sr Delivery Director at Grid Dynamics</p>
-                            </div>
-                        </div>
-                        <blockquote>
-                            Vsevolod is an extremely passionate Software Engineer who cares about what he does. He was responsible for the development of an internal tool that was used by thousands of employees later, and he did it very well! He advocated for code quality, as well as for meeting business needs, which made the application he worked on very popular and we received tons of good feedback on it. Vsevolod helped to introduce the best development practices and modern technologies - he is always on top of things and knows what technologies/practices are available and what'd be the best for a project. All of this was done in a very friendly and positive atmosphere, which helped the team to stay happy and achieve all goals even when deadlines were really tough. Communication with Vsevolod is also easy, he always goes straight to the point without playing any games. I really enjoyed working with Vsevolod.
-                        </blockquote>
-                    </article>
-                </div>
-            </section>
-
-            <section id="contact" class="contact">
-                <h2>Get in Touch</h2>
-                <p>I provide strategic technical consulting while actively mentoring engineers and engineering managers. Whether you're seeking technical expertise for your venture, looking to scale your engineering organization, or interested in professional growth opportunities, I'd love to connect.</p>
-                <p>
-                    Email me at
-                    <a href="mailto:vsevolod.brekelov@gmail.com">vsevolod.brekelov@gmail.com</a>
-                    or send a message below.
-                </p>
-                <form id="contact-form" action="https://formsubmit.co/vsevolod.brekelov@gmail.com" method="POST">
+<section id="skills" class="section skills"><div class="sectionhead"><h2>Factory toolkit</h2><a href="https://hivemill.dev/catalog/">Full Hivemill catalog</a></div><p class="intro-text">Parts of Hivemill you can use in your own factory. Open an entry to see the problem it solves and read its source.</p><details class="skill"><summary><span>Resource cleanup</span><span class="hint">Runner command</span><span class="plus" aria-hidden="true"></span></summary><div class="detail-body"><p>Preview which task worktrees can go, which Go caches qualify for trimming and which old transcripts can be compressed. A saved stash or a process using a workspace gives the runner a reason to keep it. Start with <code>hivemill clean --dry-run</code>.</p><div class="textlinks"><a href="https://github.com/volekerb/hivemill/blob/f0c566a5be8ba25d3f957b281dc5954a8a1ff010/docs/option-b-runner.md#disk-cleanup">Runner cleanup guide</a><a href="https://hivemill.dev/catalog/role-cleaner/">Earlier Cleaner role</a></div></div></details><details class="skill"><summary><span>Planner, task and judge</span><span class="hint">Runner roles</span><span class="plus" aria-hidden="true"></span></summary><div class="detail-body"><p>The planner turns a goal into tasks with explicit checks. A task session implements one change and opens its pull request. A fresh, read-only judge maps the changes back to the spec. Each role file is short enough to inspect and adapt.</p><div class="textlinks"><a href="https://github.com/volekerb/hivemill/blob/f0c566a5be8ba25d3f957b281dc5954a8a1ff010/roles/hivemill/planner.md">Planner</a><a href="https://github.com/volekerb/hivemill/blob/f0c566a5be8ba25d3f957b281dc5954a8a1ff010/roles/hivemill/task.md">Task session</a><a href="https://github.com/volekerb/hivemill/blob/f0c566a5be8ba25d3f957b281dc5954a8a1ff010/roles/hivemill/task-judge.md">Task judge</a></div></div></details><details class="skill"><summary><span>TestFlight release</span><span class="hint">Release skill</span><span class="plus" aria-hidden="true"></span></summary><div class="detail-body"><p>Preview the build number, signing mode, release notes and tester groups before uploading an iOS beta. The release script reads the project configuration so the same steps can be repeated for the next build.</p><div class="textlinks"><a href="https://github.com/volekerb/hivemill/blob/f0c566a5be8ba25d3f957b281dc5954a8a1ff010/plugins/hivemill/skills/ios-testflight-release/SKILL.md">Read the skill</a><a href="https://github.com/volekerb/hivemill/blob/f0c566a5be8ba25d3f957b281dc5954a8a1ff010/plugins/hivemill/scripts/ios-release/README.md">Project setup</a></div></div></details><details class="skill"><summary><span>Token spend audit</span><span class="hint">Cost analysis skill</span><span class="plus" aria-hidden="true"></span></summary><div class="detail-body"><p>Read local Claude session logs to find which models and sessions account for the largest share of estimated spend. The report gives you a place to start investigating an expensive run.</p><div class="textlinks"><a href="https://hivemill.dev/catalog/skill-hivemill-spend-token-spend-audit/">Skill and setup</a></div></div></details><details class="skill"><summary><span>Agent context limits</span><span class="hint">Configuration skill</span><span class="plus" aria-hidden="true"></span></summary><div class="detail-body"><p>Give workers a smaller context budget while leaving more room for the coordinating agent. The skill previews what it would change in the Claude Code settings.</p><div class="textlinks"><a href="https://hivemill.dev/catalog/skill-hivemill-spend-agent-context-limits/">Skill and setup</a></div></div></details><details class="skill"><summary><span>Scout and Evaluator</span><span class="hint">Earlier pipeline roles</span><span class="plus" aria-hidden="true"></span></summary><div class="detail-body"><p>Scout looked for overlap with tools already in the factory. Evaluator tried a candidate with the same task prompt both with and without the skill. Their role files and sample tasks are useful starting points for your own comparison.</p><div class="textlinks"><a href="https://hivemill.dev/catalog/role-scout/">Scout</a><a href="https://hivemill.dev/catalog/role-evaluator/">Evaluator</a><a href="https://github.com/volekerb/hivemill/tree/f0c566a5be8ba25d3f957b281dc5954a8a1ff010/skilleval/tasks">Sample evaluation tasks</a></div></div></details></section><section class="section" id="writing" aria-labelledby="research">
+<div class="sectionhead"><h2 id="research">Writing &amp; research</h2><a href="https://habr.com/ru/users/vbrekelov/articles/">My Habr archive</a></div>
+<p class="intro-text">Field notes from building Hivemill and testing what coding agents can do.</p><article class="series-feature"><div><p class="meta">Six-part series · Hivemill</p><h3><a href="factory/index.html">Building an AI factory</a></h3><p>In October I had 23 agents running and nine workers waiting for a turn. These are the incidents that changed how I run my factory.</p>
+<div class="textlinks"><a href="factory/23-agents-five-workers.html">Read the first post</a><a href="factory/index.html">All six posts</a></div></div>
+<figure class="worker-figure"><div aria-hidden="true" class="worker-grid"><i class="worker"></i><i class="worker"></i><i class="worker"></i><i class="worker"></i><i class="worker"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><figcaption>5 workers / 23 running agents</figcaption></figure></article>
+<article class="notebook-entry"><div class="margin-tag">Pilot notes<br>Hivemill</div><div><h3><a href="judge-pilot.html">Three changes the judge missed</a></h3><p>The second Hivemill pilot exposed a gap in how an agent reviews code. Here’s what the verdict missed and what changed in the next version.</p></div></article><article class="notebook-entry"><div class="margin-tag">Build notes</div><div><h3><a href="homelab.html">How I run an AI factory at home</a></h3><p>What happens to a coding task after I close my laptop, from its first checkout to the cleanup decision.</p><small>Working draft</small></div></article>
+<details class="skill question"><summary><span>Does a review skill catch more defects?</span><span class="hint">Proposed experiment</span><span class="plus" aria-hidden="true"></span></summary><div class="detail-body"><p>Give the same code change to the same model with and without the review skill. Repeat each condition, compare the real defects caught and count false alarms. Track tokens and time per run alongside the findings.</p><div class="textlinks"><a href="https://github.com/volekerb/hivemill/blob/f0c566a5be8ba25d3f957b281dc5954a8a1ff010/skilleval/tasks/review-diff/task.md">Review task</a><a href="https://github.com/volekerb/hivemill/blob/f0c566a5be8ba25d3f957b281dc5954a8a1ff010/roles/plugins/researcher/research-skills/skills/benchmark-protocol/SKILL.md">Benchmark protocol</a></div></div></details></section><section id="readings" class="section"><div class="sectionhead"><h2>Engineer Readings</h2><a href="https://t.me/s/engineerreadings">@engineerreadings</a></div><p class="intro-text">A selection from my Telegram channel. Articles I’ve saved, talks worth watching and occasional updates from my own projects.</p>
+<div class="filters" aria-label="Filter readings" role="group"><button aria-pressed="true" data-filter="all">All</button><button aria-pressed="false" data-filter="article">Articles</button><button aria-pressed="false" data-filter="video">Videos</button><button aria-pressed="false" data-filter="update">My updates</button></div>
+<div class="readings">
+<article class="reading" data-kind="update"><div class="reading-mark update-art" aria-hidden="true"><b></b><i></i></div><div><p class="meta">Build note · Seva Brekelov</p><h3>Moving my agents into the homelab</h3><p>The Telegram post where I first shared Hivemill and invited other engineers to try it.</p><div class="textlinks"><a href="https://t.me/engineerreadings/719">Read my post</a><a href="https://github.com/volekerb/hivemill">Repository</a></div></div></article>
+<article class="reading" data-kind="video"><div class="reading-mark video-art" aria-hidden="true"><b></b><i></i></div><div><p class="meta">Video · Maxim Fateev</p><h3>Designing a workflow engine from first principles</h3><p>A talk about how the requirements for durable workflows led to Temporal’s design.</p><div class="textlinks"><button type="button" class="textlink" id="video-start">Watch here</button><a href="https://www.youtube.com/watch?v=7XG6IRkY-Fc">YouTube</a><a href="https://t.me/engineerreadings/571">Original post</a></div><div class="player" id="player" hidden></div></div></article>
+<article class="reading" data-kind="article"><div class="reading-mark cable-art" aria-hidden="true"><b></b><i></i></div><div><p class="meta">Article · Lumafield</p><h3>What’s inside a USB-C cable?</h3><p>CT scans of four cables show just how much engineering can hide inside a connector.</p><div class="textlinks"><a href="https://www.lumafield.com/first-article/posts/usb-c-cable-charger-head-to-head-comparison-apple-thunderbolt-amazon-basics">Read the article</a><a href="https://t.me/engineerreadings/569">Original post</a></div></div></article></div></section>
+<section class="section bio" aria-label="Teaching and contact"><div><p class="meta">Teaching</p><h2>Software testing</h2><p>I’ve taught students and engineers how to test software. I’m revising and translating those lectures before sharing them here.</p></div><div id="contact"><p class="meta">Contact</p><h2>What are you building?</h2><p>I’ve worked with banks, product teams and large tech companies. I’d love to hear from people building tools or working through a hard engineering problem.</p><a class="primary" href="mailto:vsevolod.brekelov@gmail.com">Email me</a><details class="contact-options"><summary>Send a message</summary><form id="contact-form" action="https://formsubmit.co/vsevolod.brekelov@gmail.com" method="POST">
                     <input type="hidden" name="_subject" value="Message from brekelov.com">
                     <input type="hidden" name="_next" value="https://brekelov.com/thanks.html">
                     <input type="hidden" name="_template" value="table">
@@ -242,13 +99,11 @@
                         <textarea id="message" name="message" required></textarea>
                     </div>
                     <button type="submit">Send Message</button>
-                </form>
-            </section>
-        </main>
-
-        <footer>
-            <p>&copy; 2026 Vsevolod Brekelov. All Rights Reserved.</p>
-        </footer>
-    </div>
-</body>
-</html>
+                </form></details></div></section>
+<section class="references" aria-label="Professional endorsements"><details id="testimonials"><summary>Professional endorsements</summary><figure><blockquote>I had the pleasure of working closely with Seva during the launch of Miro AI. His exceptional technical architecture skills were instrumental in the success of the project. Seva consistently demonstrated outstanding acumen in making critical trade-off decisions, ensuring the AI platform was robust for production use cases. His collaborative approach with all functions greatly enhanced the team&#x27;s cohesion and we were able to ship a basket of compelling experiences in a very short amount of time. Seva is an invaluable asset to any team, and I highly recommend him for his expertise and dedication.</blockquote><figcaption><strong>Varun Parmar</strong> · General Manager at Adobe</figcaption></figure>
+<figure><blockquote>Seva is a swiss army knife, he can do the work of few engineers in the price of one and on top of his technical skills he is able to build the network in the organisation to unblock himself from any dependancy, which is as valuable as his technical capability. He has shown the ability to work in numerous team frameworks and is been always able to push the limits of the group. He is self-motivated and requires no supervision. You can rest assure what should be delivered will be delivered. When you start recruiting for your project team, you start the roster with people like Seva and you know you can sail any weather.</blockquote><figcaption><strong>Teo Georgoulis</strong> · Head of Delivery at XYB</figcaption></figure>
+<figure><blockquote>Seva is an extremely sharp engineer who always has the &quot;can do attitude&quot;. Seva is humble, sharp and always trying to make the product better. As a very senior engineer, Seva has been essential for Miro&#x27;s success. His impact is felt in many parts of the organization and he&#x27;s involved in many long term initiatives &amp; bets. I would have him on my team 100% of the time.</blockquote><figcaption><strong>Manik Sachdeva</strong> · Head of Engineering at Around (Miro)</figcaption></figure>
+<figure><blockquote>Seva has made invaluable contributions to the team. He is passionate and knowledgeable about engineering and technologies, reliable and hardworking, but most important he&#x27;s a great person, always willing to help and support, approachable, and created a great team culture. I&#x27;ve learned a lot from Seva, thanks again for everything!</blockquote><figcaption><strong>Ton Badal Regàs</strong> · Data @ Papaya - Electrifying fleets</figcaption></figure>
+<figure><blockquote>Seva is an incredibly devoted, reliable, and talented engineer. He treats those around him as family and seems to find the time to do the same amount of work that a small team can achieve. I&#x27;ve learned a great deal and have really enjoyed all of our insightful discussions on effective engineering and processes. It&#x27;s been an honour!</blockquote><figcaption><strong>Simon Swan</strong> · Director of Machine Learning &amp; Engineering</figcaption></figure>
+<figure><blockquote>Vsevolod is an extremely passionate Software Engineer who cares about what he does. He was responsible for the development of an internal tool that was used by thousands of employees later, and he did it very well! He advocated for code quality, as well as for meeting business needs, which made the application he worked on very popular and we received tons of good feedback on it. Vsevolod helped to introduce the best development practices and modern technologies - he is always on top of things and knows what technologies/practices are available and what&#x27;d be the best for a project. All of this was done in a very friendly and positive atmosphere, which helped the team to stay happy and achieve all goals even when deadlines were really tough. Communication with Vsevolod is also easy, he always goes straight to the point without playing any games. I really enjoyed working with Vsevolod.</blockquote><figcaption><strong>Larisa Sharova</strong> · Sr Delivery Director at Grid Dynamics</figcaption></figure></details></section>
+</main><footer><span id="seva">Vsevolod “Seva” Brekelov · Utrecht</span><div><a href="https://github.com/volekerb">GitHub</a><a href="https://www.linkedin.com/in/brekelov/">LinkedIn</a><a href="about.txt">Profile in Markdown</a><a href="#main">Back to top</a></div></footer></div></body></html>

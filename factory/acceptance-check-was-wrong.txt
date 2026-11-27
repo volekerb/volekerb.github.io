@@ -1,0 +1,17 @@
+# The acceptance check was wrong.
+
+Seva Brekelov · [Building an AI factory](index.html) · 6 of 6
+
+A regex rejected passing Go tests. Another proof expected release conditions on a pull-request branch. More implementation work couldn’t make those checks sound.
+
+I wanted each task to come with a proof that somebody else could run. That made it tempting to treat a failing proof as a reliable request to change the code. Two sessions gave me reasons to inspect the proof itself first.
+
+In one, the regular expression used to recognize a successful Go test run rejected passing output. In another, a release check assumed conditions that couldn’t hold on a pull-request branch. Reworking the feature in either session would have left the same mismatch waiting at the gate.
+
+The Dibsley pilot showed a third case. Its code changes landed, but signing and keychain access still blocked the iOS step. That tells me something about the environment where the release has to happen. It doesn’t tell me that the code was signed or that the app reached the store.
+
+The discipline I’d apply to a new proof is small enough to do before assigning the task. Run it on something known to pass, then something known to fail, in the same kind of environment the task will get. When a required credential exists only on the release machine, record that prerequisite so the next engineer knows what remains to be checked.
+
+## Sources
+
+Factory task-session review and the Dibsley pilot account. The signing blocker is the last state reported in that account.

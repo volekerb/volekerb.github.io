@@ -1,0 +1,28 @@
+# Seva Brekelov
+
+> Personal portfolio of Vsevolod “Seva” Brekelov, a Staff Engineer at MongoDB in Utrecht. Seva builds software modernization tools at work and Hivemill, an independent software factory, at home.
+
+## Profile and work
+
+- [Profile in Markdown](/about.txt): Current role, independent projects, past work, teaching interests and contact.
+- [Selected projects](/#projects): Hivemill, Dibsley and the Miro AI team project.
+- [Factory toolkit](/#skills): Reusable Hivemill skills and runner roles, with links to source.
+- [Hivemill repository](https://github.com/volekerb/hivemill): Public source and project documentation.
+
+## Building an AI factory
+
+- [Series index](/factory/index.html): Scope, source records and reading order.
+- [I had 23 agents running. Only five were workers.](/factory/23-agents-five-workers.txt)
+- [Writing down a lesson didn’t mean the agents learned it.](/factory/did-the-agents-learn.txt)
+- [Merged didn’t mean deployed.](/factory/merged-didnt-mean-deployed.txt)
+- [Why I replaced the agent hierarchy with a runner.](/factory/replacing-the-hierarchy.txt)
+- [The factory manufactured its own CI queue.](/factory/manufacturing-a-ci-queue.txt)
+- [The acceptance check was wrong.](/factory/acceptance-check-was-wrong.txt)
+
+## Other writing
+
+- [Writing and research](/#writing): Seva’s articles, interviews, research notes and proposed experiments.
+- [Three changes the judge missed](/judge-pilot.html): Findings from the second Hivemill pilot.
+- [How I run an AI factory at home](/homelab.html): Working draft about Seva’s homelab.
+- [Habr archive](https://habr.com/ru/users/vbrekelov/articles/): Russian-language publications.
+- [Engineer Readings](/#readings): A curated selection of Telegram articles, talks and project updates, with authors credited.

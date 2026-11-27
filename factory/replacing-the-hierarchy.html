@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Why I replaced the agent hierarchy with a runner. · Seva Brekelov</title><meta name="description" content="The first pilot merged four of five tasks. The second merged three of six and exposed behavior changes the judge had waved through.">
+<link rel="stylesheet" href="../portfolio-3.css"><link rel="alternate" type="text/plain" href="replacing-the-hierarchy.txt" title="Article in Markdown">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Why I replaced the agent hierarchy with a runner.",
+  "description": "The first pilot merged four of five tasks. The second merged three of six and exposed behavior changes the judge had waved through.",
+  "inLanguage": "en",
+  "author": {
+    "@type": "Person",
+    "@id": "/#seva",
+    "name": "Seva Brekelov",
+    "url": "/"
+  },
+  "isPartOf": {
+    "@type": "CreativeWorkSeries",
+    "name": "Building an AI factory",
+    "url": "index.html"
+  }
+}</script></head><body>
+<a href="#story" class="skip">Skip to article</a><div class="wrap"><header>
+<a href="../" class="name"><span class="monogram" aria-hidden="true">sb.</span> Seva Brekelov</a>
+<nav aria-label="Main"><a href="../#projects">Projects</a><a href="../#skills">Toolkit</a><a href="../#writing">Writing</a><a href="../#readings">Readings</a></nav>
+</header><main id="story" class="longform series-page"><p class="meta"><a href="index.html">Building an AI factory</a> · 4 of 6</p>
+<h1>Why I replaced the agent hierarchy with a runner.</h1><p class="byline">Seva Brekelov</p><p class="standfirst">The first pilot merged four of five tasks. The second merged three of six and exposed behavior changes the judge had waved through.</p>
+<div class="article-copy"><p>My earlier pipeline passed work through a lead, coder, reviewer, QA session and judge. Each new reviewer needed context. When a task came back, part of what I was paying for was reconstructing a conversation the factory had already had.</p><p>The runner gives one session the task, the tests, the fixes and the pull request. A gate re-executes the named proofs. Then a fresh judge reads the change against the specification. I kept a separate judgment call at the point where a plausible implementation still needs someone to ask whether it was the change I requested.</p><p>Pilot one merged four of five tasks at an estimated $1.33 per merged pull request. Pilot two merged three of six at an estimated $4.64. I estimated both costs from session transcripts. The second pilot also surfaced three unrequested changes in behavior that the judge had accepted. A count of successful merges would have hidden them.</p><p>The verdict now asks the judge to list each changed behavior and point to the words in the specification that justify it. That gives me something concrete to question. Two small pilots with different tasks still leave the long-run cost and the rate of missed side effects open.</p></div>
+<aside class="article-aside"><h2>Sources</h2><p>Accepted architecture decision of 25 November. The estimates come from transcripts. I didn’t reconcile them against invoices.</p><div class="textlinks"><a href="https://github.com/volekerb/hivemill/blob/f0c566a5be8ba25d3f957b281dc5954a8a1ff010/docs/adr/0009-option-b-runner.md">Architecture decision and both pilot runs</a><a href="../judge-pilot.html">Three changes the judge missed</a></div></aside>
+<div class="article-sources"><a rel="next" href="manufacturing-a-ci-queue.html">Next · The factory manufactured its own CI queue.</a><a href="replacing-the-hierarchy.txt">Read in Markdown</a></div></main>
+<footer><a href="../#writing">All writing</a><div><a href="../about.txt">Profile in Markdown</a><a href="../#contact">Get in touch</a></div></footer>
+</div></body></html>

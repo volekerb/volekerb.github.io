@@ -1,0 +1,19 @@
+# Writing down a lesson didn’t mean the agents learned it.
+
+Seva Brekelov · [Building an AI factory](index.html) · 2 of 6
+
+A checking skill had shipped. Four of the 33 coder sessions in the lesson record used it.
+
+I had done the part that was easy to see: a checking skill existed, and a coder could use it. When I looked at the sessions recorded in lesson L-033, only four out of 33 had used it. The presence of the file answered a different question from the one I cared about.
+
+I saw something similar with specifications passed through messages. A message could have been sent successfully, yet the next session could still proceed without its contents. The point where I recorded an instruction and the point where the worker needed it were two different places.
+
+In the later runner, a task has to name the proof for each acceptance criterion before dispatch. The gate can rerun the named checks. That gives me a concrete event to inspect when I ask what happened on a particular task. It also means an important check can survive a handoff between sessions.
+
+I don’t have a second comparable count showing that the original skill’s uptake improved. I’d repeat the audit on eligible tasks and record whether the check ran, what it found, and whether anybody acted on the finding. A higher invocation count alone would leave the last two questions open.
+
+## Sources
+
+Operator record L-033 covers the original 33 coder sessions. The later runner decision documents the proof requirement.
+
+- [How the runner handles acceptance proofs](https://github.com/volekerb/hivemill/blob/f0c566a5be8ba25d3f957b281dc5954a8a1ff010/docs/adr/0009-option-b-runner.md)

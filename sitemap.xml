@@ -1,8 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://brekelov.com/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
-  </url>
+  <url><loc>https://brekelov.com/</loc></url>
+  <url><loc>https://brekelov.com/factory/index.html</loc></url>
+  <url><loc>https://brekelov.com/factory/23-agents-five-workers.html</loc></url>
+  <url><loc>https://brekelov.com/factory/did-the-agents-learn.html</loc></url>
+  <url><loc>https://brekelov.com/factory/merged-didnt-mean-deployed.html</loc></url>
+  <url><loc>https://brekelov.com/factory/replacing-the-hierarchy.html</loc></url>
+  <url><loc>https://brekelov.com/factory/manufacturing-a-ci-queue.html</loc></url>
+  <url><loc>https://brekelov.com/factory/acceptance-check-was-wrong.html</loc></url>
+  <url><loc>https://brekelov.com/homelab.html</loc></url>
+  <url><loc>https://brekelov.com/judge-pilot.html</loc></url>
 </urlset>
