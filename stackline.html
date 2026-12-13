@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>I only meant to tidy up my desk · Seva Brekelov</title>
+  <title>My home lab rack build · Seva Brekelov</title>
   <meta name="description" content="I 3D-printed a 5U rack for two Proxmox hosts and a Mac mini. Then I gave an idle screen a Daft Punk-inspired dashboard. Photos, parts and Bambu Studio files.">
   <link rel="canonical" href="https://brekelov.com/stackline.html">
   <meta property="og:type" content="article">
-  <meta property="og:title" content="I only meant to tidy up my desk">
-  <meta property="og:description" content="A 3D-printed homelab rack, a switch that wouldn’t fit and a screen I finally have a reason to look at.">
+  <meta property="og:title" content="My home lab rack build">
+  <meta property="og:description" content="I printed a rack for my Dell, Lenovo and Mac mini. Here’s how I designed it, put it together and set up the dashboard next to it.">
   <meta property="og:url" content="https://brekelov.com/stackline.html">
   <meta property="og:image" content="https://brekelov.com/assets/stackline/office.jpg">
   <meta property="og:image:alt" content="The green light from my printed rack reflecting on the desk beside the dashboard.">
@@ -19,7 +19,7 @@
   {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
-    "headline": "I only meant to tidy up my desk",
+    "headline": "My home lab rack build",
     "inLanguage": "en",
     "image": "https://brekelov.com/assets/stackline/office.jpg",
     "datePublished": "2026-12-13",
@@ -37,45 +37,41 @@
   <main id="story" class="longform rack">
     <article>
       <p class="meta">Workshop notes &nbsp;·&nbsp; <time datetime="2026-12-13">13 December 2026</time></p>
-      <h1>I only meant to tidy up my desk</h1>
-      <p class="standfirst">The rack was finished. I plugged in a Philips Hue strip, saw the little green hexagons on the desk and thought, oh man, I love this. Then I looked at the screen next to it.</p>
+      <h1>My home lab rack build</h1>
+      <p class="standfirst">I’ve been building my home lab in my office for a while now. This weekend I finished printing and assembling a rack for it. Here’s how it looks.</p>
       <figure class="wide">
         <img src="assets/stackline/office.jpg" width="960" height="720" fetchpriority="high" alt="A blue and pink dashboard, the green glow of a white rack, and my tube amp under a black pegboard.">
-        <figcaption>My office on Sunday night. The screen was the last thing I did.</figcaption>
+        <figcaption>My desk on Sunday evening. The green light is a Philips Hue strip inside the rack.</figcaption>
       </figure>
-      <p>I mostly used that little monitor for debugging, on the odd occasion when a machine needed input from a keyboard. The rest of the time it just sat there.</p>
-      <p>I’ll get back to the screen. First, let me show you what I was calling a homelab.</p>
+      <p>I started with a Dell and a Lenovo. I wanted to run my coding agents and CI pipelines at home, along with NanoClaw, Home Assistant, Plex and a few small Docker services. Later I bought a Mac mini for iOS development.</p>
+      <p>I use <a href="https://hivemill.dev/">Hivemill</a> to give the agents work, run the tests and have another agent review the changes. I have a separate factory on the Mac for the iOS app. I can close my laptop, leave everything running and connect to the sessions later with Herdr.</p>
+      <p>I’m a big Ubiquiti fan. Pretty much everything on my network is UniFi, from the Dream Machine SE and the two U7 Pro Max access points to the doorbell. I got a UniFi switch for the office too.</p>
+      <p>For a while the Mac mini sat on the Dell and the Dell sat on the switch. It all worked great. At some point I wanted to clean up the desk and give each machine its own place.</p>
       <div class="pair wide">
         <figure>
           <img src="assets/stackline/before.jpg" loading="lazy" width="960" height="1280" alt="The Mac mini on the Dell, the Dell on the UniFi switch, a tangle of leads and a yellow tape measure.">
-          <figcaption>My previous rack. The switch had to support the entire operation.</figcaption>
+          <figcaption>The Mac mini, Dell and UniFi switch before the build.</figcaption>
         </figure>
         <figure>
-          <img src="assets/stackline/printer.jpg" loading="lazy" width="720" height="1280" alt="Holding a freshly printed white honeycomb side wall in front of my Bambu Lab P2S.">
-          <figcaption>One side off the printer. The little rectangular slots along the edges are for nuts.</figcaption>
+          <img src="assets/stackline/bench.jpg" loading="lazy" width="960" height="1280" alt="Printed parts, tools and boxes of screws laid out on the workbench.">
+          <figcaption>Getting the parts and screws together on my workbench.</figcaption>
         </figure>
       </div>
-      <h2>Why I had three computers in the first place</h2>
-      <p>It started with wanting my coding agents to keep working when I closed my laptop. I use Herdr to drop in on their terminal sessions. <a href="https://hivemill.dev/">Hivemill</a> takes care of handing out the work, running checks and getting a second pair of eyes on a change. That’s what I mean when I say I run a factory at home.</p>
-      <p>I picked up a Lenovo and a Dell. I also wanted somewhere to run CI pipelines, a NanoClaw agent, Home Assistant, Plex and a few small Docker services. Then I bought the Mac mini for iOS development. It has a factory of its own.</p>
-      <p>All of this worked remarkably well in a pile. Which is probably why it stayed a pile for so long.</p>
-      <h2>My very convincing 3D model</h2>
-      <p>I print something on my Bambu Lab P2S pretty much every day. I’d been itching to make something bigger, something I’d see and use every day too. A little 10-inch rack seemed about right.</p>
-      <p>I worked on the plan with Claude Fable. Honestly, I was amazed by what came back. I could turn the whole thing around in a Three.js viewer, open the individual parts in CAD and follow the assembly instructions. There were even pockets in the rails to hold the nuts while I put the screws in.</p>
-      <p>One small problem. My switch didn’t fit.</p>
-      <p>I’m a big Ubiquiti fan. I have the Dream Machine SE, a couple of U7 Pro Max access points, the doorbell, the lot. It turns out that “an eight-port UniFi switch” leaves quite a bit of room for interpretation.</p>
-      <p>We’d identified the switch from a photo. The model we picked was 210.4 mm wide. Mine is a <a href="https://techspecs.ui.com/unifi/switching/usw-pro-8-poe">UniFi Pro 8 PoE</a>. Ubiquiti lists the long side at 248 mm. The gap between my rails was 222.25 mm.</p>
+      <h2>Printing the rack</h2>
+      <p>I use my Bambu Lab P2S almost every day. I’d been wanting to do something bigger with it, so I decided to print the whole rack, including the shelves for the computers.</p>
+      <p>I made a plan with Claude Fable. I was amazed by what it came up with. I had the CAD files for all the parts and a Three.js model I could turn around and take through the assembly step by step. You can try it below.</p>
       <div class="wide pair design">
         <figure>
-          <img src="assets/stackline/test-fit.jpg" width="600" height="1131" loading="lazy" alt="The white UniFi switch sticks out past both sides of the tray I printed for it.">
-          <figcaption>Well, that’s not going in.</figcaption>
+          <img src="assets/stackline/printer.jpg" loading="lazy" width="720" height="1280" alt="Holding a freshly printed white honeycomb wall in front of my Bambu Lab P2S.">
+          <figcaption>One of the two side walls, straight off the printer.</figcaption>
         </figure>
         <figure>
-          <a href="https://claude.ai/artifact/CQ9YJKWxBPLkxNhNqNrBG7" aria-label="Open the interactive Stackline 5U guide in Claude"><img src="assets/stackline/rack-model.jpg" width="621" height="601" loading="lazy" alt="The revised 5U model with coloured faceplates and the switch above the rack."></a>
-          <figcaption><a href="https://claude.ai/artifact/CQ9YJKWxBPLkxNhNqNrBG7">Turn the revised rack around in Claude</a> and try step 6. That little frame behind the patch panel is the part I only realised I needed once I’d put the fronts on.</figcaption>
+          <a href="https://claude.ai/artifact/CQ9YJKWxBPLkxNhNqNrBG7" aria-label="Open the interactive Stackline 5U guide in Claude"><img src="assets/stackline/rack-model.jpg" width="621" height="601" loading="lazy" alt="A Three.js model of the rack with coloured faceplates and the switch above it."></a>
+          <figcaption><a href="https://claude.ai/artifact/CQ9YJKWxBPLkxNhNqNrBG7">Open the 3D model in Claude</a> and select “Start building” to see how the parts go together.</figcaption>
         </figure>
       </div>
-      <p>Turning the switch sideways would have put the Ethernet ports up against a wall. Widening the opening meant widening everything that went across the front. Even the 246 mm I used in the second drawing, plus the rails, would have taken a one-piece faceplate past the 256 mm bed. And I already had two perfectly good side walls.</p>
+      <p>Both sides are the same part. If you look closely at the one I’m holding, you can see little rectangular slots along the edges. That’s where the nuts go. Once they’re in, I can put a screw through the front without trying to hold a nut somewhere inside the rack.</p>
+      <p>I had to make a couple of adjustments as I went. My <a href="https://techspecs.ui.com/unifi/switching/usw-pro-8-poe">UniFi Switch Pro 8 PoE</a> was wider than the one in our first drawing. Making the whole rack wider would have put the front panels over the P2S’s 256 mm print limit. I liked the sides I’d already printed, so I printed the black base a second time and put the switch on top.</p>
       <div class="pair wide">
         <figure>
           <img src="assets/stackline/frame.jpg" width="960" height="1280" loading="lazy" alt="White side walls, a black back panel and a bottom tray on the workbench, with the original pile behind them.">
@@ -83,20 +79,20 @@
         </figure>
         <figure>
           <img src="assets/stackline/top.jpg" width="960" height="1280" loading="lazy" alt="The switch resting on a flat black deck, with short leads looping down through the top row of openings.">
-          <figcaption>The switch went from the bottom of the pile to the top.</figcaption>
+          <figcaption>I ran short Ethernet cables straight through the openings below the switch.</figcaption>
         </figure>
       </div>
-      <p>I went with a flat black deck on top. The 3D guide shows a tray with raised edges and a row of keystone jacks. In the end I ran the cables straight through the openings. I also swapped the two bottom machines around, so the Dell is on the bottom.</p>
-      <p>Then I noticed the patch panel sat 4 mm too far back. Every other front had a tray behind it. This one didn’t. I printed a 4 mm spacer and screwed the same panel back on. Now they all line up.</p>
-      <p>The honeycomb was there for ventilation. Seeing what it did to the light from the Hue strip was a very nice bonus.</p>
-      <h2>About that screen</h2>
-      <p>By then I had a glowing rack and a perfectly good monitor sitting next to it, waiting for something to break. Surely I could do better than that.</p>
-      <p>I asked Opus 5.5 to build me a dashboard in the style of Daft Punk. Less than seven minutes later it was running on the screen. For comparison, Bambu Studio reckons it takes about thirteen minutes to print the tiny rectangle for checking the fit of a single network jack.</p>
+      <p>Each computer slides into its own tray. I used one rack unit for the Dell, one for the Lenovo and two for the Mac mini. The patch panel takes the last one.</p>
+      <p>When I put the fronts on, I could see that the patch panel sat a little further back than the others. The difference was the thickness of the tray behind each of the other panels. I printed a 4 mm spacer, put it behind the patch panel and everything lined up. That’s the part you see in step 6.</p>
+      <h2>The lights and the dashboard</h2>
+      <p>Once I’d connected everything I put a Philips Hue strip inside, just because I thought it would look nice. I really like how the honeycomb pattern shows up on the desk.</p>
+      <p>Then I looked at the little screen next to it and thought, hey, I could use that for something. I’d mostly kept it there for debugging, in case one of the machines needed a keyboard and a monitor.</p>
+      <p>I asked Opus 5.5 to build me a Daft Punk-style dashboard for the home lab. In under seven minutes it was up and running.</p>
       <figure class="wide">
         <img src="assets/stackline/dashboard.jpg" width="1280" height="960" loading="lazy" alt="The dashboard above a compact keyboard. The bottom row shows three tasks working on the Mac and two questions on the Lenovo.">
-        <figcaption>Look at the yellow 2 along the bottom. I’ve blurred the private details.</figcaption>
+        <figcaption>The dashboard on the MSI monitor. I’ve blurred the private details.</figcaption>
       </figure>
-      <p>That’s two questions waiting for me. I can see them from my chair without opening a terminal. The Mac, meanwhile, has three tasks on the go. I asked for Daft Punk and my favourite feature is a little yellow number.</p>
+      <p>The bit I check most often is at the bottom. In this photo the Mac is busy with three tasks, and that yellow 2 on the Lenovo means the agents have two questions for me. I can see that from my chair.</p>
       <div class="movie wide">
         <video width="720" height="1280" controls playsinline preload="metadata" poster="assets/stackline/finished.jpg" aria-label="Silent video showing the illuminated rack, the desk and the dashboard">
           <source src="assets/stackline/walkthrough.mp4" type="video/mp4">
@@ -104,7 +100,7 @@
         </video>
         <div>
           <p class="meta">Sunday night &nbsp;·&nbsp; 7 seconds &nbsp;·&nbsp; Silent</p>
-          <p>I’m very happy with this little corner of my office. I used to turn the screen on when something went wrong. Now I keep looking over at it when everything’s working.</p>
+          <p>I’m really happy with how it all came together. Here’s a closer look with the lights on.</p>
         </div>
       </div>
       <section id="parts">
@@ -122,13 +118,13 @@
       </section>
       <section id="files">
         <h2>Print your own</h2>
-        <p>I’ve put the project together for a Bambu Lab P2S with a 0.4 mm nozzle and black and white PETG Matte. The Project tab has eight photos of the build. The full kit includes the hardware list, assembly notes, a visual guide to the plates, all 14 parts in STL and STEP and Fable’s CadQuery source.</p>
+        <p>I’ve put the project together for a Bambu Lab P2S with a 0.4 mm nozzle and black and white PETG Matte. The Project tab has eight photos of the build. I’ve included a shopping list for the hardware, assembly notes, a guide to the plates, all 14 parts in both STL and STEP, and Fable’s CadQuery source in the ZIP.</p>
         <div class="files">
           <a href="assets/stackline/stackline-p2s.3mf" download>Download the Bambu Studio project <small>3MF · 3.9 MB</small></a>
           <a href="assets/stackline/stackline-kit.zip" download>Download the full build kit <small>ZIP · 9.3 MB</small></a>
         </div>
-        <p><strong>I used the flat top.</strong> Choose plates 1–12 for this layout. A fresh slice at 0.24 mm estimates 37 hours 21 minutes and 1.29 kg of PETG, including the test piece. I haven’t reprinted the repackaged project.</p>
-        <p>Plate 13 is an alternative top with raised edges. There’s only 247.4 mm between them. A 248 mm case won’t fit inside. Measure yours before you commit four hours of printer time.</p>
+        <p><strong>I used the flat top.</strong> Choose plates 1–12 for the rack in my photos. In the 3D guide the Lenovo and Dell are the other way round and the switch sits in a tray. I also left out the keystone jacks. A fresh slice at 0.24 mm estimates 37 hours 21 minutes and 1.29 kg of PETG, including the test piece. I haven’t reprinted the repackaged project.</p>
+        <p>Plate 13 is an alternative top with raised edges. There’s only 247.4 mm between them. My switch is listed at 248 mm, so I’d stick with plate 12 for that model.</p>
       </section>
       <div class="article-sources"><a href="homelab.html">How I run an AI factory at home</a><a href="./#writing">All writing</a></div>
     </article>

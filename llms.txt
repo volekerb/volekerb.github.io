@@ -23,7 +23,7 @@
 
 - [Writing and research](/#writing): Seva’s articles, interviews, research notes and proposed experiments.
 - [Three changes the judge missed](/judge-pilot.html): Findings from the second Hivemill pilot.
-- [I only meant to tidy up my desk](/stackline.html) covers the 3D-printed 5U rack, Proxmox setup and downloadable Bambu Studio project.
+- [My home lab rack build](/stackline.html) covers the 3D-printed 5U rack, Proxmox setup and downloadable Bambu Studio project.
 - [How I run an AI factory at home](/homelab.html): Working draft about Seva’s homelab.
 - [Habr archive](https://habr.com/ru/users/vbrekelov/articles/): Russian-language publications.
 - [Engineer Readings](/#readings): A curated selection of Telegram articles, talks and project updates, with authors credited.

@@ -7,7 +7,7 @@
 .rack .pair, .rack .movie { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(12px,2.2vw,24px) }
 .rack img, .rack video { width:100%; height:auto; display:block; border-radius:4px; background:#242520 }
 .rack .pair img { aspect-ratio:3/4; object-fit:cover; object-position:50% 68% }
-.rack .design { grid-template-columns:minmax(0,53fr) minmax(0,103fr) }
+.rack .design { grid-template-columns:minmax(0,56fr) minmax(0,103fr) }
 .rack .design img { aspect-ratio:auto }
 .rack .design figure > a { display:block }
 .rack figcaption { font-size:.91rem; padding:.75em 0 0 }
