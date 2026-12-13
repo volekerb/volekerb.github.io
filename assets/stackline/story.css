@@ -1,0 +1,38 @@
+.rack { margin-top:clamp(34px,5vw,68px) }
+.rack h1 { max-width:15ch; text-wrap:balance }
+.rack h2 { text-wrap:balance; margin-top:1.35em }
+.rack p + p { margin-top:1em }
+.rack .meta, .rack figcaption { color:var(--soft); line-height:1.55 }
+.rack .wide { width:min(920px,90vw); position:relative; left:50%; transform:translateX(-50%); margin:30px 0 }
+.rack .pair, .rack .movie { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(12px,2.2vw,24px) }
+.rack img, .rack video { width:100%; height:auto; display:block; border-radius:4px; background:#242520 }
+.rack .pair img { aspect-ratio:3/4; object-fit:cover; object-position:50% 68% }
+.rack .design { grid-template-columns:minmax(0,56fr) minmax(0,103fr) }
+.rack .design img { aspect-ratio:auto }
+.rack .design figure > a { display:block }
+.rack figcaption { font-size:.91rem; padding:.75em 0 0 }
+.rack .movie { grid-template-columns:minmax(0,2fr) minmax(0,3fr); gap:0; align-items:center; background:#efeee4 }
+.rack .movie div { padding:clamp(22px,4vw,48px) }
+.rack .movie video { aspect-ratio:9/16; object-fit:cover }
+.rack .movie div p:last-child { font:clamp(1.45rem,2.5vw,2rem)/1.35 var(--serif); color:var(--ink); letter-spacing:-.02em }
+.rack .parts { display:grid; grid-template-columns:minmax(115px,23%) minmax(0,1fr); margin:26px 0 20px; border-bottom:1px solid var(--rule) }
+.rack dt,.rack dd { padding:1em 0; border-top:1px solid var(--rule); margin:0 }
+.rack dt { font: .9rem/1.6 var(--mono); color:var(--rust); padding-right:1em }
+.rack dd { color:var(--soft) }
+.rack strong { color:var(--ink) }
+.rack .files { margin:22px 0; padding:6px 20px; background:#efeee4; border-left:3px solid #997955 }
+.rack .files a { display:flex; flex-wrap:wrap; gap:5px 1em; justify-content:space-between; padding:14px 0; font-weight:600 }
+.rack .files a + a { border-top:1px solid #cacabc }
+.rack small { font: .85rem/1.6 var(--mono) }
+@media(max-width:620px){
+  .rack h1 { font-size:clamp(2.85rem,12.5vw,4.35rem) }
+  .rack .movie, .rack .pair { grid-template-columns:1fr; gap:18px }
+  .rack .wide { margin:22px 0 }
+  .rack .movie { gap:0 }
+  .rack .movie video { width:min(100%,310px); margin:auto }
+  .rack .parts { display:block }
+  .rack dt { padding-bottom:0 }
+  .rack dd { border:0; padding-top:.35em }
+  .rack .files a { display:block }
+  .rack small { display:block; margin-top:.4em }
+}
