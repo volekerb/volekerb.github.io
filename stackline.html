@@ -64,8 +64,18 @@
       <p>I worked on the plan with Claude Fable. Honestly, I was amazed by what came back. I could turn the whole thing around in a Three.js viewer, open the individual parts in CAD and follow the assembly instructions. There were even pockets in the rails to hold the nuts while I put the screws in.</p>
       <p>One small problem. My switch didn’t fit.</p>
       <p>I’m a big Ubiquiti fan. I have the Dream Machine SE, a couple of U7 Pro Max access points, the doorbell, the lot. It turns out that “an eight-port UniFi switch” leaves quite a bit of room for interpretation.</p>
-      <p>The first drawing allowed 210.4 mm for the switch. Mine is a <a href="https://techspecs.ui.com/unifi/switching/usw-pro-8-poe">UniFi Pro 8 PoE</a>. Ubiquiti lists the long side at 248 mm. The gap between my rails was 222.25 mm.</p>
-      <p>Widening the opening meant widening everything that went across the front. Even the 246 mm I used in the second drawing, plus the rails, would have taken a one-piece faceplate past the 256 mm bed. And I already had two perfectly good side walls.</p>
+      <p>We’d identified the switch from a photo. The model we picked was 210.4 mm wide. Mine is a <a href="https://techspecs.ui.com/unifi/switching/usw-pro-8-poe">UniFi Pro 8 PoE</a>. Ubiquiti lists the long side at 248 mm. The gap between my rails was 222.25 mm.</p>
+      <div class="wide pair design">
+        <figure>
+          <img src="assets/stackline/test-fit.jpg" width="600" height="1131" loading="lazy" alt="The white UniFi switch sticks out past both sides of the tray I printed for it.">
+          <figcaption>Well, that’s not going in.</figcaption>
+        </figure>
+        <figure>
+          <a href="https://claude.ai/artifact/CQ9YJKWxBPLkxNhNqNrBG7" aria-label="Open the interactive Stackline 5U guide in Claude"><img src="assets/stackline/rack-model.jpg" width="621" height="601" loading="lazy" alt="The revised 5U model with coloured faceplates and the switch above the rack."></a>
+          <figcaption><a href="https://claude.ai/artifact/CQ9YJKWxBPLkxNhNqNrBG7">Turn the revised rack around in Claude</a> and try step 6. That little frame behind the patch panel is the part I only realised I needed once I’d put the fronts on.</figcaption>
+        </figure>
+      </div>
+      <p>Turning the switch sideways would have put the Ethernet ports up against a wall. Widening the opening meant widening everything that went across the front. Even the 246 mm I used in the second drawing, plus the rails, would have taken a one-piece faceplate past the 256 mm bed. And I already had two perfectly good side walls.</p>
       <div class="pair wide">
         <figure>
           <img src="assets/stackline/frame.jpg" width="960" height="1280" loading="lazy" alt="White side walls, a black back panel and a bottom tray on the workbench, with the original pile behind them.">
@@ -76,7 +86,8 @@
           <figcaption>The switch went from the bottom of the pile to the top.</figcaption>
         </figure>
       </div>
-      <p>So I put it on a flat black deck, ran the short Ethernet cables down through the patch panel and used a 4 mm spacer behind the panel to bring it level with the other fronts. That left exactly enough room inside for the Dell, the Lenovo and the Mac.</p>
+      <p>I went with a flat black deck on top. The 3D guide shows a tray with raised edges and a row of keystone jacks. In the end I ran the cables straight through the openings. I also swapped the two bottom machines around, so the Dell is on the bottom.</p>
+      <p>Then I noticed the patch panel sat 4 mm too far back. Every other front had a tray behind it. This one didn’t. I printed a 4 mm spacer and screwed the same panel back on. Now they all line up.</p>
       <p>The honeycomb was there for ventilation. Seeing what it did to the light from the Hue strip was a very nice bonus.</p>
       <h2>About that screen</h2>
       <p>By then I had a glowing rack and a perfectly good monitor sitting next to it, waiting for something to break. Surely I could do better than that.</p>
@@ -111,7 +122,7 @@
       </section>
       <section id="files">
         <h2>Print your own</h2>
-        <p>I’ve put the project together for a Bambu Lab P2S with a 0.4 mm nozzle and black and white PETG Matte. The Project tab has eight photos of the build. The full kit includes the hardware list, assembly notes, a visual guide to the plates, STL meshes, the available STEP files and Fable’s CadQuery source.</p>
+        <p>I’ve put the project together for a Bambu Lab P2S with a 0.4 mm nozzle and black and white PETG Matte. The Project tab has eight photos of the build. The full kit includes the hardware list, assembly notes, a visual guide to the plates, all 14 parts in STL and STEP and Fable’s CadQuery source.</p>
         <div class="files">
           <a href="assets/stackline/stackline-p2s.3mf" download>Download the Bambu Studio project <small>3MF · 3.9 MB</small></a>
           <a href="assets/stackline/stackline-kit.zip" download>Download the full build kit <small>ZIP · 9.3 MB</small></a>
