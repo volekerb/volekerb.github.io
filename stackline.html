@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>I only meant to tidy up my desk · Seva Brekelov</title>
+  <meta name="description" content="I 3D-printed a 5U rack for two Proxmox hosts and a Mac mini. Then I gave an idle screen a Daft Punk-inspired dashboard. Photos, parts and Bambu Studio files.">
+  <link rel="canonical" href="https://brekelov.com/stackline.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="I only meant to tidy up my desk">
+  <meta property="og:description" content="A 3D-printed homelab rack, a switch that wouldn’t fit and a screen I finally have a reason to look at.">
+  <meta property="og:url" content="https://brekelov.com/stackline.html">
+  <meta property="og:image" content="https://brekelov.com/assets/stackline/office.jpg">
+  <meta property="og:image:alt" content="The green light from my printed rack reflecting on the desk beside the dashboard.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="portfolio-3.css?v=92ce920b27">
+  <link rel="stylesheet" href="assets/stackline/story.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "I only meant to tidy up my desk",
+    "inLanguage": "en",
+    "image": "https://brekelov.com/assets/stackline/office.jpg",
+    "datePublished": "2026-12-13",
+    "author": {"@type": "Person", "name": "Seva Brekelov", "url": "https://brekelov.com/"}
+  }
+  </script>
+</head>
+<body>
+<a href="#story" class="skip">Skip to article</a>
+<div class="wrap">
+  <header>
+    <a href="./" class="name"><span class="monogram" aria-hidden="true">sb.</span> Seva Brekelov</a>
+    <nav aria-label="Main"><a href="./#projects">Projects</a><a href="./#skills">Toolkit</a><a href="./#writing">Writing</a><a href="./#readings">Readings</a></nav>
+  </header>
+  <main id="story" class="longform rack">
+    <article>
+      <p class="meta">Workshop notes &nbsp;·&nbsp; <time datetime="2026-12-13">13 December 2026</time></p>
+      <h1>I only meant to tidy up my desk</h1>
+      <p class="standfirst">The rack was finished. I plugged in a Philips Hue strip, saw the little green hexagons on the desk and thought, oh man, I love this. Then I looked at the screen next to it.</p>
+      <figure class="wide">
+        <img src="assets/stackline/office.jpg" width="960" height="720" fetchpriority="high" alt="A blue and pink dashboard, the green glow of a white rack, and my tube amp under a black pegboard.">
+        <figcaption>My office on Sunday night. The screen was the last thing I did.</figcaption>
+      </figure>
+      <p>I mostly used that little monitor for debugging, on the odd occasion when a machine needed input from a keyboard. The rest of the time it just sat there.</p>
+      <p>I’ll get back to the screen. First, let me show you what I was calling a homelab.</p>
+      <div class="pair wide">
+        <figure>
+          <img src="assets/stackline/before.jpg" loading="lazy" width="960" height="1280" alt="The Mac mini on the Dell, the Dell on the UniFi switch, a tangle of leads and a yellow tape measure.">
+          <figcaption>My previous rack. The switch had to support the entire operation.</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/stackline/printer.jpg" loading="lazy" width="720" height="1280" alt="Holding a freshly printed white honeycomb side wall in front of my Bambu Lab P2S.">
+          <figcaption>One side off the printer. The little rectangular slots along the edges are for nuts.</figcaption>
+        </figure>
+      </div>
+      <h2>Why I had three computers in the first place</h2>
+      <p>It started with wanting my coding agents to keep working when I closed my laptop. I use Herdr to drop in on their terminal sessions. <a href="https://hivemill.dev/">Hivemill</a> takes care of handing out the work, running checks and getting a second pair of eyes on a change. That’s what I mean when I say I run a factory at home.</p>
+      <p>I picked up a Lenovo and a Dell. I also wanted somewhere to run CI pipelines, a NanoClaw agent, Home Assistant, Plex and a few small Docker services. Then I bought the Mac mini for iOS development. It has a factory of its own.</p>
+      <p>All of this worked remarkably well in a pile. Which is probably why it stayed a pile for so long.</p>
+      <h2>My very convincing 3D model</h2>
+      <p>I print something on my Bambu Lab P2S pretty much every day. I’d been itching to make something bigger, something I’d see and use every day too. A little 10-inch rack seemed about right.</p>
+      <p>I worked on the plan with Claude Fable. Honestly, I was amazed by what came back. I could turn the whole thing around in a Three.js viewer, open the individual parts in CAD and follow the assembly instructions. There were even pockets in the rails to hold the nuts while I put the screws in.</p>
+      <p>One small problem. My switch didn’t fit.</p>
+      <p>I’m a big Ubiquiti fan. I have the Dream Machine SE, a couple of U7 Pro Max access points, the doorbell, the lot. It turns out that “an eight-port UniFi switch” leaves quite a bit of room for interpretation.</p>
+      <p>The first drawing allowed 210.4 mm for the switch. Mine is a <a href="https://techspecs.ui.com/unifi/switching/usw-pro-8-poe">UniFi Pro 8 PoE</a>. Ubiquiti lists the long side at 248 mm. The gap between my rails was 222.25 mm.</p>
+      <p>Widening the opening meant widening everything that went across the front. Even the 246 mm I used in the second drawing, plus the rails, would have taken a one-piece faceplate past the 256 mm bed. And I already had two perfectly good side walls.</p>
+      <div class="pair wide">
+        <figure>
+          <img src="assets/stackline/frame.jpg" width="960" height="1280" loading="lazy" alt="White side walls, a black back panel and a bottom tray on the workbench, with the original pile behind them.">
+          <figcaption>The old setup is still running in the background.</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/stackline/top.jpg" width="960" height="1280" loading="lazy" alt="The switch resting on a flat black deck, with short leads looping down through the top row of openings.">
+          <figcaption>The switch went from the bottom of the pile to the top.</figcaption>
+        </figure>
+      </div>
+      <p>So I put it on a flat black deck, ran the short Ethernet cables down through the patch panel and used a 4 mm spacer behind the panel to bring it level with the other fronts. That left exactly enough room inside for the Dell, the Lenovo and the Mac.</p>
+      <p>The honeycomb was there for ventilation. Seeing what it did to the light from the Hue strip was a very nice bonus.</p>
+      <h2>About that screen</h2>
+      <p>By then I had a glowing rack and a perfectly good monitor sitting next to it, waiting for something to break. Surely I could do better than that.</p>
+      <p>I asked Opus 5.5 to build me a dashboard in the style of Daft Punk. Less than seven minutes later it was running on the screen. For comparison, Bambu Studio reckons it takes about thirteen minutes to print the tiny rectangle for checking the fit of a single network jack.</p>
+      <figure class="wide">
+        <img src="assets/stackline/dashboard.jpg" width="1280" height="960" loading="lazy" alt="The dashboard above a compact keyboard. The bottom row shows three tasks working on the Mac and two questions on the Lenovo.">
+        <figcaption>Look at the yellow 2 along the bottom. I’ve blurred the private details.</figcaption>
+      </figure>
+      <p>That’s two questions waiting for me. I can see them from my chair without opening a terminal. The Mac, meanwhile, has three tasks on the go. I asked for Daft Punk and my favourite feature is a little yellow number.</p>
+      <div class="movie wide">
+        <video width="720" height="1280" controls playsinline preload="metadata" poster="assets/stackline/finished.jpg" aria-label="Silent video showing the illuminated rack, the desk and the dashboard">
+          <source src="assets/stackline/walkthrough.mp4" type="video/mp4">
+          <a href="assets/stackline/walkthrough.mp4">Watch the short walkaround</a>
+        </video>
+        <div>
+          <p class="meta">Sunday night &nbsp;·&nbsp; 7 seconds &nbsp;·&nbsp; Silent</p>
+          <p>I’m very happy with this little corner of my office. I used to turn the screen on when something went wrong. Now I keep looking over at it when everything’s working.</p>
+        </div>
+      </div>
+      <section id="parts">
+        <h2>What’s in the rack</h2>
+        <p>Here’s the stack from the desk up. The Dell and Lenovo run Proxmox VE 9.2 with local LVM-thin storage. A <a href="https://pve.proxmox.com/pve-docs/pve-admin-guide.pdf#page=161">QDevice</a> gives the two-node cluster a third vote. Two votes make a quorum. The Mac runs macOS separately.</p>
+        <dl class="parts">
+          <dt>1U · Dell</dt><dd><strong>OptiPlex Micro 7010</strong><br>Core i5-13500T, 16 GB RAM, 256 GB WD SN740 NVMe. One development VM with 16 vCPUs and 12 GiB of RAM.</dd>
+          <dt>1U · Lenovo</dt><dd><strong>ThinkCentre M70q Gen 3</strong><br>Core i5-12400T, 32 GB RAM, 512 GB WD SN740 NVMe. One development VM (8 vCPUs, 12 GiB), a NanoClaw VM (4 vCPUs, 6 GiB), a Home Assistant VM (2 vCPUs, 4 GiB) and a Debian LXC container for Plex (4 cores, 2 GiB).</dd>
+          <dt>2U · Apple</dt><dd><strong>Mac mini</strong><br>M5 Pro, 15 CPU cores, 24 GB unified memory, 500 GB internal disk as reported by macOS. My iOS factory.</dd>
+          <dt>1U · Cabling</dt><dd>Printed eight-opening patch panel, 4 mm spacer and short Ethernet leads.</dd>
+          <dt>On top</dt><dd>UniFi Switch Pro 8 PoE (USW-Pro-8-PoE) on a flat black deck.</dd>
+          <dt>Finishing touches</dt><dd>Philips Hue lightstrip, MSI monitor and Logitech keyboard with a trackpad.</dd>
+        </dl>
+        <p class="meta">All five Proxmox guests were running when I checked on 13 December. Memory figures for guests are allocations.</p>
+      </section>
+      <section id="files">
+        <h2>Print your own</h2>
+        <p>I’ve put the project together for a Bambu Lab P2S with a 0.4 mm nozzle and black and white PETG Matte. The full kit includes the hardware list, assembly notes, a visual guide to the plates, STL meshes, the available STEP files and Fable’s CadQuery source.</p>
+        <div class="files">
+          <a href="assets/stackline/stackline-p2s.3mf" download>Download the Bambu Studio project <small>3MF · 1.7 MB</small></a>
+          <a href="assets/stackline/stackline-kit.zip" download>Download the full build kit <small>ZIP · 5.8 MB</small></a>
+        </div>
+        <p><strong>I used the flat top.</strong> Choose plates 1–12 for this layout. A fresh slice at 0.24 mm estimates 37 hours 21 minutes and 1.29 kg of PETG, including the test piece. I haven’t reprinted the repackaged project.</p>
+        <p>Plate 13 is an alternative top with raised edges. There’s only 247.4 mm between them. A 248 mm case won’t fit inside. Measure yours before you commit four hours of printer time.</p>
+      </section>
+      <div class="article-sources"><a href="homelab.html">How I run an AI factory at home</a><a href="./#writing">All writing</a></div>
+    </article>
+  </main>
+  <footer><a href="./">Back to Seva’s workshop</a><a href="./#contact">Get in touch</a></footer>
+</div>
+</body>
+</html>
