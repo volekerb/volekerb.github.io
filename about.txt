@@ -2,7 +2,7 @@
 
 Vsevolod “Seva” Brekelov lives in Utrecht, Netherlands. He builds software factories and uses them to develop his own products. He is exploring how to manage swarms of coding agents and decide which changes need human review.
 
-He studies mechanical engineering and uses LLMs for everyday projects. He designed a rack for his home lab with Claude and printed it on his Bambu Lab P2S.
+He studies mechanical engineering and uses LLMs for everyday projects.
 
 ## Professional background
 
