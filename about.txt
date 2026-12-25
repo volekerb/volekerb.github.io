@@ -1,23 +1,25 @@
 # Seva Brekelov
 
-Vsevolod “Seva” Brekelov is a Staff Engineer at MongoDB, based in Utrecht, Netherlands. He builds a platform for software modernization and works directly with customers as a field engineer.
+Vsevolod “Seva” Brekelov lives in Utrecht, Netherlands. He builds software factories and uses them to develop his own products. He is exploring how to manage swarms of coding agents and decide which changes need human review.
 
-## Projects and experience
+He studies mechanical engineering and uses LLMs for everyday projects. He designed a rack for his home lab with Claude and printed it on his Bambu Lab P2S.
 
-- [Hivemill](https://hivemill.dev/) is Seva’s independent, open-source software factory. It runs coding tasks on his homelab and checks proposed changes against their specifications. The [catalog](https://hivemill.dev/catalog/) contains skills and roles other builders can use. [Source code](https://github.com/volekerb/hivemill).
-- Dibsley is Seva’s independent iOS product. It is in development toward its first App Store release.
-- At Miro, Seva led AI engineering for the launch of Miro AI. His experience includes product companies, large technology companies and banks.
-- Seva has taught software testing and is revising and translating his lectures. He is studying mechanical engineering and is interested in electronics.
+## Professional background
+
+Seva is a Staff Engineer at MongoDB. He builds a platform for software modernization and works directly with customers as a field engineer on application migrations. He previously led engineering for the launch of Miro AI and taught software testing at ITMO University.
+
+## Personal projects
+
+- [Dibsley](https://dibsley.com/) lets people share wishlists. Friends can reserve gifts without revealing who picked what to the list owner. [Request an iOS beta invitation by email](mailto:vsevolod.brekelov@gmail.com?subject=Dibsley%20iOS%20beta%20request).
+- [Clove Cookbook](https://clovecookbook.com/) turns cooking videos shared through Telegram into editable recipes. It makes shopping lists based on the menu and number of guests.
+- [Hivemill](https://hivemill.dev/) is Seva’s open-source software factory for Debian and macOS. Its Go runner coordinates agents that plan, implement and review each task. Teams can extend the workflow with skills and plugins. See the [source code](https://github.com/volekerb/hivemill) and [catalog of tools and roles](https://hivemill.dev/catalog/).
 
 ## Writing
 
-- [Building an AI factory](factory/index.html) is Seva’s six-part series on operating Hivemill. [Start with the worker-capacity incident](factory/23-agents-five-workers.txt).
-
-- [Three changes the judge missed](judge-pilot.html) looks at what an agent missed in a Hivemill pilot.
-- [How I run an AI factory at home](homelab.html) is a working draft about Seva’s setup and the path a task takes through it.
-- [Seva’s Habr archive](https://habr.com/ru/users/vbrekelov/articles/) includes interviews about building a conference video platform and cross-browser testing with Playwright.
-- [Engineer Readings](https://t.me/s/engineerreadings) is Seva’s Telegram channel. It includes articles and videos by other creators alongside his own project updates.
+- [My home lab rack build](https://brekelov.com/stackline.html) shows how Seva printed a rack for three computers and a UniFi switch. It includes build photos and print files.
+- [The rules were the bottleneck](https://hivemill.dev/blog/rules-were-the-bottleneck/) examines five days of agent runs, including 66 attempts blocked by checks that could never pass.
+- [Engineer Readings](https://t.me/s/engineerreadings) is Seva’s Telegram channel. He shares other people’s articles and talks alongside his own project updates.
 
 ## Contact
 
-Seva is interested in working with engineers and product builders. [Email Seva](mailto:vsevolod.brekelov@gmail.com), visit [GitHub](https://github.com/volekerb) or connect on [LinkedIn](https://www.linkedin.com/in/brekelov/).
+[Email Seva](mailto:vsevolod.brekelov@gmail.com) about working together. His profiles are on [GitHub](https://github.com/volekerb), [LinkedIn](https://www.linkedin.com/in/brekelov/) and [Habr](https://habr.com/ru/users/vbrekelov/articles/).

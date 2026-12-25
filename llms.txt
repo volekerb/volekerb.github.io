@@ -1,29 +1,23 @@
 # Seva Brekelov
 
-> Personal portfolio of Vsevolod “Seva” Brekelov, a Staff Engineer at MongoDB in Utrecht. Seva builds software modernization tools at work and Hivemill, an independent software factory, at home.
+> Vsevolod “Seva” Brekelov builds software factories and new products in Utrecht, Netherlands. He explores how to manage swarms of coding agents, studies mechanical engineering and uses LLMs in everyday projects.
 
-## Profile and work
+## Profile
 
-- [Profile in Markdown](/about.txt): Current role, independent projects, past work, teaching interests and contact.
-- [Selected projects](/#projects): Hivemill, Dibsley and the Miro AI team project.
-- [Factory toolkit](/#skills): Reusable Hivemill skills and runner roles, with links to source.
-- [Hivemill repository](https://github.com/volekerb/hivemill): Public source and project documentation.
+- [Profile in Markdown](/about.txt) covers Seva’s work as a Staff Engineer at MongoDB, the launch of Miro AI, teaching at ITMO University and his personal projects.
+- [Contact](/#contact) includes email, GitHub and LinkedIn.
 
-## Building an AI factory
+## Personal projects
 
-- [Series index](/factory/index.html): Scope, source records and reading order.
-- [I had 23 agents running. Only five were workers.](/factory/23-agents-five-workers.txt)
-- [Writing down a lesson didn’t mean the agents learned it.](/factory/did-the-agents-learn.txt)
-- [Merged didn’t mean deployed.](/factory/merged-didnt-mean-deployed.txt)
-- [Why I replaced the agent hierarchy with a runner.](/factory/replacing-the-hierarchy.txt)
-- [The factory manufactured its own CI queue.](/factory/manufacturing-a-ci-queue.txt)
-- [The acceptance check was wrong.](/factory/acceptance-check-was-wrong.txt)
+- [Dibsley](https://dibsley.com/) lets friends reserve gifts on a shared wishlist. The [project entry](/#dibsley) includes the iOS beta contact.
+- [Clove Cookbook](https://clovecookbook.com/) turns cooking videos into recipes and shopping lists.
+- [Hivemill](https://hivemill.dev/) is an open-source software factory for Debian and macOS. Its Go runner coordinates multiple agents in a workflow that teams can extend with skills and plugins.
+- [Hivemill tools and agent roles](/#skills) links to release, testing and cleanup tools, role instructions and sample tasks.
+- [Hivemill source](https://github.com/volekerb/hivemill) contains the Go implementation and project documentation.
 
-## Other writing
+## Published writing and reading recommendations
 
-- [Writing and research](/#writing): Seva’s articles, interviews, research notes and proposed experiments.
-- [Three changes the judge missed](/judge-pilot.html): Findings from the second Hivemill pilot.
-- [My home lab rack build](/stackline.html) covers the 3D-printed 5U rack, Proxmox setup and downloadable Bambu Studio project.
-- [How I run an AI factory at home](/homelab.html): Working draft about Seva’s homelab.
-- [Habr archive](https://habr.com/ru/users/vbrekelov/articles/): Russian-language publications.
-- [Engineer Readings](/#readings): A curated selection of Telegram articles, talks and project updates, with authors credited.
+- [My home lab rack build](https://brekelov.com/stackline.html) includes photos, a 3D model and print files.
+- [The rules were the bottleneck](https://hivemill.dev/blog/rules-were-the-bottleneck/) analyzes failed checks and delays in two software factories.
+- [Habr archive](https://habr.com/ru/users/vbrekelov/articles/) lists Seva’s Russian-language publications.
+- [Engineer Readings](/#readings) collects posts from [Seva’s Telegram channel](https://t.me/s/engineerreadings). Seva shares articles and talks by others as well as his own updates.
